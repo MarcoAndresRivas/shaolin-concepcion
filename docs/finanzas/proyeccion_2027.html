@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyección Financiera 2027</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 40px 20px; color: #1a1a2e; }
+        h1 { color: #1a1a2e; border-bottom: 3px solid #c9a84c; padding-bottom: 10px; }
+        h2 { color: #2d2d44; border-bottom: 1px solid #e0e0e0; padding-bottom: 5px; margin-top: 40px; }
+        h3 { color: #3d3d5c; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; font-size: 13px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #1a1a2e; color: #c9a84c; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; font-family: 'Monaco', 'Consolas', monospace; font-size: 12px; }
+        pre { background: #1a1a2e; color: #e0e0e0; padding: 15px; border-radius: 8px; overflow-x: auto; font-size: 12px; }
+        pre code { background: none; padding: 0; color: inherit; }
+        .header { text-align: center; margin-bottom: 40px; padding-bottom: 20px; border-bottom: 2px solid #c9a84c; }
+        .meta { color: #666; font-size: 14px; }
+        @media print { body { padding: 0; } }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Proyección Financiera 2027</h1>
+        <div class="meta">Versión 1.0 | 2025-01-15 | Borrador para revisión</div>
+    </div>
+    <h1 id="proyeccion-financiera-2027-shaolin-guan-ecosistema">PROYECCIÓN FINANCIERA 2027 — SHAOLIN GUAN ECOSISTEMA</h1>
+<h2 id="escenarios-conservador-base-agresivo">Escenarios: Conservador / Base / Agresivo</h2>
+<p><strong>Versión:</strong> 1.0 — Borrador para revisión contador/socios<br />
+<strong>Fecha:</strong> 2025-01-15<br />
+<strong>Moneda:</strong> CLP (Pesos Chilenos) — Valores enteros, sin decimales</p>
+<hr />
+<h2 id="supuestos-macro-ano-2027">SUPUESTOS MACRO (Año 2027)</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Conservador</th>
+<th>Base</th>
+<th>Agresivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alumnos activos promedio (Concepción)</td>
+<td>80</td>
+<td>110</td>
+<td>150</td>
+</tr>
+<tr>
+<td>Mensualidad promedio (CLP)</td>
+<td>$65.000</td>
+<td>$75.000</td>
+<td>$85.000</td>
+</tr>
+<tr>
+<td>Matrícula nuevos (CLP)</td>
+<td>$40.000</td>
+<td>$50.000</td>
+<td>$60.000</td>
+</tr>
+<tr>
+<td>Nuevos alumnos/mes (neto churn)</td>
+<td>5</td>
+<td>8</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Churn mensual</td>
+<td>8%</td>
+<td>6%</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>Subvenciones IND/GORE/Muni</td>
+<td>$2.000.000</td>
+<td>$4.000.000</td>
+<td>$6.000.000</td>
+</tr>
+<tr>
+<td>Patrocinios/Donaciones</td>
+<td>$500.000</td>
+<td>$1.500.000</td>
+<td>$3.000.000</td>
+</tr>
+<tr>
+<td>Seminarios/Eventos (ingresos brutos)</td>
+<td>$8.000.000</td>
+<td>$15.000.000</td>
+<td>$25.000.000</td>
+</tr>
+<tr>
+<td>Merch/Productos (ventas netas Club)</td>
+<td>$3.000.000</td>
+<td>$6.000.000</td>
+<td>$10.000.000</td>
+</tr>
+<tr>
+<td>Nueva Sede (Santiago - Q3)</td>
+<td>No</td>
+<td>Sí (60 alumnos)</td>
+<td>Sí (100 alumnos)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="club-deportivo-estado-de-resultados-2027-clp-anual">CLUB DEPORTIVO — ESTADO DE RESULTADOS 2027 (CLP Anual)</h2>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Conservador</th>
+<th>Base</th>
+<th>Agresivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>INGRESOS</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Cuotas Mensuales</td>
+<td>$62.400.000</td>
+<td>$99.000.000</td>
+<td>$153.000.000</td>
+</tr>
+<tr>
+<td>Matrículas</td>
+<td>$2.400.000</td>
+<td>$4.800.000</td>
+<td>$8.640.000</td>
+</tr>
+<tr>
+<td>Subvenciones</td>
+<td>$2.000.000</td>
+<td>$4.000.000</td>
+<td>$6.000.000</td>
+</tr>
+<tr>
+<td>Patrocinios/Donaciones</td>
+<td>$500.000</td>
+<td>$1.500.000</td>
+<td>$3.000.000</td>
+</tr>
+<tr>
+<td>Seminarios/Eventos (Brutos)</td>
+<td>$8.000.000</td>
+<td>$15.000.000</td>
+<td>$25.000.000</td>
+</tr>
+<tr>
+<td>Merch/Productos (Netos Club)</td>
+<td>$3.000.000</td>
+<td>$6.000.000</td>
+<td>$10.000.000</td>
+</tr>
+<tr>
+<td><strong>TOTAL INGRESOS BRUTOS</strong></td>
+<td><strong>$78.300.000</strong></td>
+<td><strong>$130.300.000</strong></td>
+<td><strong>$205.640.000</strong></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>COSTOS DIRECTOS (Sede — 40% Fondo Intocable)</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Arriendo + Gastos Comunes (40m²)</td>
+<td>$12.000.000</td>
+<td>$12.000.000</td>
+<td>$12.000.000</td>
+</tr>
+<tr>
+<td>Tatami / Equipamiento / Insumos</td>
+<td>$2.400.000</td>
+<td>$3.000.000</td>
+<td>$4.000.000</td>
+</tr>
+<tr>
+<td>Boletas Monitores (Horas clase)</td>
+<td>$8.000.000</td>
+<td>$12.000.000</td>
+<td>$18.000.000</td>
+</tr>
+<tr>
+<td>Servicios Básicos / Aseo / Seguros</td>
+<td>$1.800.000</td>
+<td>$2.200.000</td>
+<td>$3.000.000</td>
+</tr>
+<tr>
+<td><strong>TOTAL COSTOS SEDE</strong></td>
+<td><strong>$24.200.000</strong></td>
+<td><strong>$29.200.000</strong></td>
+<td><strong>$37.000.000</strong></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>*<em>FEE GESTIÓN SpA (38% Ingresos Netos<em>)</em></em></td>
+<td><strong>$19.800.000</strong></td>
+<td><strong>$34.500.000</strong></td>
+<td><strong>$57.200.000</strong></td>
+</tr>
+<tr>
+<td>*Ingresos Netos = Brutos - Devoluciones (3%) - Becas (2%)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>GASTOS PROPIOS CLUB (Buffer 22%)</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Marketing Local / Activaciones</td>
+<td>$1.200.000</td>
+<td>$2.000.000</td>
+<td>$3.500.000</td>
+</tr>
+<tr>
+<td>Capacitación / Certificaciones DGMN</td>
+<td>$500.000</td>
+<td>$800.000</td>
+<td>$1.200.000</td>
+</tr>
+<tr>
+<td>Imprevistos / Reserva</td>
+<td>$1.500.000</td>
+<td>$2.500.000</td>
+<td>$4.000.000</td>
+</tr>
+<tr>
+<td><strong>TOTAL GASTOS CLUB</strong></td>
+<td><strong>$3.200.000</strong></td>
+<td><strong>$5.300.000</strong></td>
+<td><strong>$8.700.000</strong></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>RESULTADO CLUB (Superávit/Déficit)</strong></td>
+<td><strong>$31.100.000</strong></td>
+<td><strong>$61.300.000</strong></td>
+<td><strong>$102.740.000</strong></td>
+</tr>
+<tr>
+<td><strong>Margen Club</strong></td>
+<td><strong>39.7%</strong></td>
+<td><strong>47.0%</strong></td>
+<td><strong>50.0%</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Nota:</strong> El "Resultado Club" NO es utilidad distribuible (sin fines de lucro). Debe reinvertirse en: mejoras sede, equipamiento, becas, reservas, expansión Club.</p>
+</blockquote>
+<hr />
+<h2 id="spa-estado-de-resultados-2027-clp-anual">SpA — ESTADO DE RESULTADOS 2027 (CLP Anual)</h2>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Conservador</th>
+<th>Base</th>
+<th>Agresivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>INGRESOS SpA</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Fee Base Club (38% Netos)</td>
+<td>$19.800.000</td>
+<td>$34.500.000</td>
+<td>$57.200.000</td>
+</tr>
+<tr>
+<td>Fee Eventos (18% Margen Neto Eventos)</td>
+<td>$1.080.000</td>
+<td>$2.430.000</td>
+<td>$4.500.000</td>
+</tr>
+<tr>
+<td>Fee Merch Club (15% Ventas Netas)</td>
+<td>$450.000</td>
+<td>$900.000</td>
+<td>$1.500.000</td>
+</tr>
+<tr>
+<td>E-commerce Merch (100% SpA - Neto)</td>
+<td>$1.500.000</td>
+<td>$3.500.000</td>
+<td>$6.000.000</td>
+</tr>
+<tr>
+<td>Setup Nueva Sede (Único)</td>
+<td>$0</td>
+<td>$4.000.000</td>
+<td>$6.000.000</td>
+</tr>
+<tr>
+<td>Royalty Sede Nueva (8% Ingresos Netos Sede)</td>
+<td>$0</td>
+<td>$3.000.000</td>
+<td>$6.000.000</td>
+</tr>
+<tr>
+<td><strong>TOTAL INGRESOS SpA</strong></td>
+<td><strong>$22.830.000</strong></td>
+<td><strong>$48.330.000</strong></td>
+<td><strong>$81.200.000</strong></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>COSTOS FIJOS (Sueldos + Overhead)</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Sueldos 4 Socios (Base + Cotizaciones 1.7x)</td>
+<td>$14.400.000</td>
+<td>$16.800.000</td>
+<td>$19.200.000</td>
+</tr>
+<tr>
+<td>Variables / Bonos (Estimado 30% base)</td>
+<td>$4.320.000</td>
+<td>$5.040.000</td>
+<td>$5.760.000</td>
+</tr>
+<tr>
+<td>Contador / Legal / Admin</td>
+<td>$1.800.000</td>
+<td>$2.400.000</td>
+<td>$3.000.000</td>
+</tr>
+<tr>
+<td>Oficina / Servicios / Tech (Hosting, SaaS, Dominios)</td>
+<td>$1.200.000</td>
+<td>$1.800.000</td>
+<td>$2.500.000</td>
+</tr>
+<tr>
+<td>Marketing SpA (Marca, Ads, Contenido)</td>
+<td>$1.500.000</td>
+<td>$2.500.000</td>
+<td>$4.000.000</td>
+</tr>
+<tr>
+<td>Seguros (RC, D&amp;O, Key-Man)</td>
+<td>$800.000</td>
+<td>$1.200.000</td>
+<td>$1.500.000</td>
+</tr>
+<tr>
+<td><strong>TOTAL COSTOS FIJOS</strong></td>
+<td><strong>$24.020.000</strong></td>
+<td><strong>$29.740.000</strong></td>
+<td><strong>$35.960.000</strong></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>COSTOS VARIABLES (Eventos / Merch / Expansión)</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Producción Eventos (Costo directo)</td>
+<td>$6.400.000</td>
+<td>$11.200.000</td>
+<td>$18.000.000</td>
+</tr>
+<tr>
+<td>COGS Merch (E-commerce + Stock)</td>
+<td>$900.000</td>
+<td>$2.100.000</td>
+<td>$3.600.000</td>
+</tr>
+<tr>
+<td>Costos Setup Nueva Sede</td>
+<td>$0</td>
+<td>$2.500.000</td>
+<td>$3.500.000</td>
+</tr>
+<tr>
+<td><strong>TOTAL COSTOS VARIABLES</strong></td>
+<td><strong>$7.300.000</strong></td>
+<td><strong>$15.800.000</strong></td>
+<td><strong>$25.100.000</strong></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>EBITDA SpA</strong></td>
+<td><strong>-$8.490.000</strong></td>
+<td><strong>$2.790.000</strong></td>
+<td><strong>$20.140.000</strong></td>
+</tr>
+<tr>
+<td><strong>Margen EBITDA</strong></td>
+<td><strong>-37.2%</strong></td>
+<td><strong>5.8%</strong></td>
+<td><strong>24.8%</strong></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>D&amp;A (Equipos, Tech, Mejoras)</td>
+<td>$1.200.000</td>
+<td>$1.800.000</td>
+<td>$2.500.000</td>
+</tr>
+<tr>
+<td>Intereses / Financiamiento</td>
+<td>$0</td>
+<td>$0</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Impuesto 1ra Categoría (25% Base Imponible)</td>
+<td>$0</td>
+<td>$250.000</td>
+<td>$4.400.000</td>
+</tr>
+<tr>
+<td><strong>UTILIDAD NETA SpA</strong></td>
+<td><strong>-$9.690.000</strong></td>
+<td><strong>$740.000</strong></td>
+<td><strong>$13.240.000</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="dividendos-proyectados-si-utilidad-neta-0-y-politica-50-distribucion">DIVIDENDOS PROYECTADOS (Si Utilidad Neta &gt; 0 y Política 50% Distribución)</h2>
+<table>
+<thead>
+<tr>
+<th>Socio</th>
+<th>%</th>
+<th>Conservador</th>
+<th>Base (50% dist = $370k)</th>
+<th>Agresivo (50% dist = $6.62M)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Marco</strong></td>
+<td>40%</td>
+<td>$0</td>
+<td><strong>$148.000</strong></td>
+<td><strong>$2.65M</strong></td>
+</tr>
+<tr>
+<td><strong>Franco</strong></td>
+<td>20%</td>
+<td>$0</td>
+<td><strong>$74.000</strong></td>
+<td><strong>$1.32M</strong></td>
+</tr>
+<tr>
+<td><strong>Benjamín</strong></td>
+<td>20%</td>
+<td>$0</td>
+<td><strong>$74.000</strong></td>
+<td><strong>$1.32M</strong></td>
+</tr>
+<tr>
+<td><strong>Maxi</strong></td>
+<td>20%</td>
+<td>$0</td>
+<td><strong>$74.000</strong></td>
+<td><strong>$1.32M</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Año 1 (Conservador): SpA en pérdida → 0% dividendos, 100% reinversión.</strong><br />
+<strong>Año 1 (Base): SpA equilibrada → $740k utilidad → $370k dividendos (simbólico, refuerza cultura).</strong><br />
+<strong>Año 1 (Agresivo): SpA rentable → $6.6M dividendos → dinero real a socios.</strong></p>
+</blockquote>
+<hr />
+<h2 id="flujo-de-caja-consolidado-club-spa-escenario-base">FLUJO DE CAJA CONSOLIDADO (Club + SpA) — ESCENARIO BASE</h2>
+<table>
+<thead>
+<tr>
+<th>Mes</th>
+<th>Ingreso Club</th>
+<th>Fee Base SpA</th>
+<th>Costos Sede Club</th>
+<th>Sueldos SpA</th>
+<th>Costos Variables SpA</th>
+<th>Caja Neta Acumulada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ene</td>
+<td>$8.5M</td>
+<td>$3.2M</td>
+<td>$2.4M</td>
+<td>$1.4M</td>
+<td>$0.5M</td>
+<td>$1.0M</td>
+</tr>
+<tr>
+<td>Feb</td>
+<td>$9.2M</td>
+<td>$3.5M</td>
+<td>$2.4M</td>
+<td>$1.4M</td>
+<td>$0.8M</td>
+<td>$2.1M</td>
+</tr>
+<tr>
+<td>Mar</td>
+<td>$10.1M</td>
+<td>$3.8M</td>
+<td>$2.4M</td>
+<td>$1.4M</td>
+<td>$1.2M (Evento Q1)</td>
+<td>$3.4M</td>
+</tr>
+<tr>
+<td>Abr</td>
+<td>$9.8M</td>
+<td>$3.7M</td>
+<td>$2.4M</td>
+<td>$1.4M</td>
+<td>$0.5M</td>
+<td>$5.2M</td>
+</tr>
+<tr>
+<td>May</td>
+<td>$10.5M</td>
+<td>$4.0M</td>
+<td>$2.4M</td>
+<td>$1.4M</td>
+<td>$0.6M</td>
+<td>$7.3M</td>
+</tr>
+<tr>
+<td>Jun</td>
+<td>$11.2M</td>
+<td>$4.3M</td>
+<td>$2.4M</td>
+<td>$1.4M</td>
+<td>$1.5M (Evento Q2)</td>
+<td>$8.9M</td>
+</tr>
+<tr>
+<td>Jul</td>
+<td>$11.0M</td>
+<td>$4.2M</td>
+<td>$2.4M</td>
+<td>$1.4M</td>
+<td>$2.5M (Setup Sede Stgo)</td>
+<td>$7.4M</td>
+</tr>
+<tr>
+<td>Ago</td>
+<td>$12.5M</td>
+<td>$4.8M</td>
+<td>$2.8M</td>
+<td>$1.6M</td>
+<td>$1.0M</td>
+<td>$9.6M</td>
+</tr>
+<tr>
+<td>Sep</td>
+<td>$13.2M</td>
+<td>$5.0M</td>
+<td>$2.8M</td>
+<td>$1.6M</td>
+<td>$1.2M (Evento Q3)</td>
+<td>$12.2M</td>
+</tr>
+<tr>
+<td>Oct</td>
+<td>$12.8M</td>
+<td>$4.9M</td>
+<td>$2.8M</td>
+<td>$1.6M</td>
+<td>$0.8M</td>
+<td>$14.9M</td>
+</tr>
+<tr>
+<td>Nov</td>
+<td>$13.5M</td>
+<td>$5.1M</td>
+<td>$2.8M</td>
+<td>$1.6M</td>
+<td>$1.8M (Evento Q4)</td>
+<td>$17.1M</td>
+</tr>
+<tr>
+<td>Dic</td>
+<td>$14.0M</td>
+<td>$5.3M</td>
+<td>$2.8M</td>
+<td>$1.6M</td>
+<td>$0.7M</td>
+<td><strong>$20.7M</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Caja neta anual ~$20.7M</strong> → Reserva 3-6 meses opex consolidado ($12-15M) + Capital expansión Año 2.</p>
+</blockquote>
+<hr />
+<h2 id="analisis-sensibilidad-escenario-base">ANÁLISIS SENSIBILIDAD (Escenario Base)</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Impacto en EBITDA SpA (Δ $1M)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+10 alumnos estables</td>
+<td>+$7.5M/año (Fee base + Royalty futura)</td>
+</tr>
+<tr>
+<td>+5% ocupación clases</td>
+<td>+$3.2M/año</td>
+</tr>
+<tr>
+<td>-5% churn</td>
+<td>+$4.8M/año (LTV ↑)</td>
+</tr>
+<tr>
+<td>1 Seminario extra trimestre</td>
+<td>+$2.5M/año</td>
+</tr>
+<tr>
+<td>Nueva sede Santiago (60 alumnos)</td>
+<td>+$9.0M/año (Royalty + Fee base)</td>
+</tr>
+<tr>
+<td>Merch E-commerce x2</td>
+<td>+$1.8M/año</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="recomendaciones-financieras-2027">RECOMENDACIONES FINANCIERAS 2027</h2>
+<ol>
+<li><strong>Mantener Fee Base 38%</strong> (rango 35-40%) — Cubre sueldos 4 socios + overhead en escenario Base.</li>
+<li><strong>Reserva SpA 3 meses opex ($7.5M)</strong> antes de distribuir dividendos.</li>
+<li><strong>Capital semilla SpA: $15M</strong> (aportes socios + préstamo Club sin interés) para cubrir Q1-Q2 mientras crece fee base.</li>
+<li><strong>Contratar seguro Key-Man Marco ($200M)</strong> mes 1 — Costo ~$1.5M/año (gasto deducible).</li>
+<li><strong>Revisión trimestral KPIs + P&amp;L</strong> — Ajuste fee base ±2% si desviación &gt;15% presupuesto.</li>
+<li><strong>No distribuir dividendos Año 1</strong> salvo escenario Agresivo → Reinvertir en: Tech multi-sede, Marketing marca, Fondo expansión Sede 3.</li>
+</ol>
+<hr />
+<h2 id="sueldos-base-detallados-2027-clp-mensuales">SUELDOS BASE DETALLADOS 2027 (CLP Mensuales)</h2>
+<table>
+<thead>
+<tr>
+<th>Socio</th>
+<th>Sueldo Base</th>
+<th>Cotizaciones (1.7x)</th>
+<th>Costo Total Empresa</th>
+<th>Variable Anual Estimada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marco (GG)</td>
+<td>$1.800.000</td>
+<td>$1.260.000</td>
+<td>$3.060.000</td>
+<td>5-10% EBITDA</td>
+</tr>
+<tr>
+<td>Franco (Ops)</td>
+<td>$1.350.000</td>
+<td>$945.000</td>
+<td>$2.295.000</td>
+<td>% Margen Eventos</td>
+</tr>
+<tr>
+<td>Benjamín (Ops)</td>
+<td>$1.350.000</td>
+<td>$945.000</td>
+<td>$2.295.000</td>
+<td>% Margen Eventos</td>
+</tr>
+<tr>
+<td>Maxi (Com)</td>
+<td>$1.150.000</td>
+<td>$805.000</td>
+<td>$1.955.000</td>
+<td>% Ventas Merch + Sedes</td>
+</tr>
+<tr>
+<td><strong>TOTAL</strong></td>
+<td><strong>$5.650.000</strong></td>
+<td><strong>$3.955.000</strong></td>
+<td><strong>$9.605.000</strong></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Costo anual sueldos + cotizaciones: ~$115M</strong> (Base) / ~$130M (Agresivo con ajustes)</p>
+</blockquote>
+<hr />
+<h2 id="inversion-inicial-requerida-setup-spa-tienda">INVERSIÓN INICIAL REQUERIDA (Setup SpA + Tienda)</h2>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Monto CLP</th>
+<th>Financiamiento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Constitución legal (notaría, publicación, CBR)</td>
+<td>$300.000</td>
+<td>Aportes socios</td>
+</tr>
+<tr>
+<td>Capital trabajo 3 meses</td>
+<td>$18.000.000</td>
+<td>Préstamo Club sin interés + Aportes</td>
+</tr>
+<tr>
+<td>Tech setup (multi-tenancy, hosting, dominios)</td>
+<td>$2.500.000</td>
+<td>Aportes socios</td>
+</tr>
+<tr>
+<td>Marketing marca / lanzamiento</td>
+<td>$2.000.000</td>
+<td>Aportes socios</td>
+</tr>
+<tr>
+<td><strong>Tienda Shopify Setup</strong> (tema, apps, Transbank, migración, fotos)</td>
+<td><strong>$2.500.000</strong></td>
+<td><strong>Capital SpA</strong></td>
+</tr>
+<tr>
+<td>Stock inicial consignado Club</td>
+<td>$1.000.000</td>
+<td>SpA financia</td>
+</tr>
+<tr>
+<td>Seguros (RC, D&amp;O, Key-Man)</td>
+<td>$2.000.000</td>
+<td>Gasto SpA</td>
+</tr>
+<tr>
+<td><strong>TOTAL</strong></td>
+<td><strong>~$28.3M</strong></td>
+<td><strong>Ver estructura abajo</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="estructura-financiamiento-setup">ESTRUCTURA FINANCIAMIENTO SETUP</h2>
+<table>
+<thead>
+<tr>
+<th>Fuente</th>
+<th>Monto</th>
+<th>Comentario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Préstamo Club → SpA (sin interés, 24 cuotas)</td>
+<td>$15.000.000</td>
+<td>Club tiene superávit proyectado $61M Base</td>
+</tr>
+<tr>
+<td>Aportes socios (cuenta corriente)</td>
+<td>$10.000.000</td>
+<td>Según %: Marco $4M, Franco $2M, Benja $2M, Maxi $2M</td>
+</tr>
+<tr>
+<td>Capital mínimo SpA ($1.000)</td>
+<td>$1.000</td>
+<td>Formal</td>
+</tr>
+<tr>
+<td><strong>TOTAL</strong></td>
+<td><strong>$25.000.001</strong></td>
+<td><strong>Cubre setup + 3 meses opex</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Ventaja préstamo Club:</strong> No diluye, no tiene costo, se paga con fee base meses 4-27. Contador valida tratamiento tributario.</p>
+</blockquote>
+<hr />
+<h2 id="kpis-financieros-de-seguimiento-mensual">KPIs FINANCIEROS DE SEGUIMIENTO MENSUAL</h2>
+<table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Fórmula</th>
+<th>Meta Base</th>
+<th>Alerta Roja</th>
+<th>Responsable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ingresos Netos Club</strong></td>
+<td>Cuotas + Matrículas + Subvenciones + Patrocinios - Dev - Becas</td>
+<td>&gt;$10.8M/mes</td>
+<td>&lt;$8.5M 2 meses</td>
+<td>Marco + Contador</td>
+</tr>
+<tr>
+<td><strong>Fee Base SpA</strong></td>
+<td>38% Ingresos Netos Club</td>
+<td>&gt;$4.1M/mes</td>
+<td>&lt;$3.2M 2 meses</td>
+<td>Marco + Contador</td>
+</tr>
+<tr>
+<td><strong>EBITDA SpA</strong></td>
+<td>Ingresos SpA - Costos Fijos - Costos Variables</td>
+<td>&gt;$0 (Break-even Q3)</td>
+<td>Negativo 3 meses</td>
+<td>Marco + Contador</td>
+</tr>
+<tr>
+<td><strong>Cobranza Efectiva</strong></td>
+<td>Cuotas pagadas / Cuotas emitidas</td>
+<td>≥ 90%</td>
+<td>&lt;85%</td>
+<td>Marco + Contador</td>
+</tr>
+<tr>
+<td><strong>Morosidad &gt;60d</strong></td>
+<td>Saldo vencido &gt;60d / Cartera total</td>
+<td>≤ 5%</td>
+<td>&gt;8%</td>
+<td>Marco + Contador</td>
+</tr>
+<tr>
+<td><strong>CAC (Costo Adquisición)</strong></td>
+<td>Marketing Spend / Nuevos Matriculados</td>
+<td>&lt;$25.000</td>
+<td>&gt;$35.000</td>
+<td>Maxi</td>
+</tr>
+<tr>
+<td><strong>LTV</strong></td>
+<td>(Mensualidad × 12 × % Retención) / Churn</td>
+<td>&gt;$500.000</td>
+<td>&lt;$350.000</td>
+<td>Maxi</td>
+</tr>
+<tr>
+<td><strong>Margen Merch Blended</strong></td>
+<td>(Ingresos Web + Club - COGS) / Ingresos</td>
+<td>&gt;50%</td>
+<td>&lt;40%</td>
+<td>Maxi</td>
+</tr>
+<tr>
+<td><strong>Margen Eventos</strong></td>
+<td>(Ingresos - Costos Directos) / Ingresos</td>
+<td>&gt;25%</td>
+<td>&lt;15%</td>
+<td>Franco/Benja</td>
+</tr>
+<tr>
+<td><strong>Caja Consolidada</strong></td>
+<td>Saldo bancario Club + SpA</td>
+<td>&gt;3 meses opex</td>
+<td>&lt;1.5 meses opex</td>
+<td>Marco</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>ELABORADO POR:</strong> Gerencia General SpA (Marco Andrés Rivas Molina)<br />
+<strong>FECHA:</strong> {{FECHA_PROYECCION}}<br />
+<strong>REVISADO POR:</strong> Contador SpA / Asesor Financiero<br />
+<strong>APROBADO POR:</strong> Consejo Superior / Junta Club / Socios SpA</p>
+</body>
+</html>
