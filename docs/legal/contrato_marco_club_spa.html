@@ -85,8 +85,73 @@
 <td><strong>Relaciones Internacionales</strong></td>
 <td>Coordinación HQ Argentina, Embajada China, Instituto Confucio, viajes Dengfeng</td>
 </tr>
+<tr>
+<td><strong>Gestión Instructores (Club)</strong></td>
+<td>Contratación boletas, horarios, pagos, evaluación desempeño, certificaciones DGMN</td>
+</tr>
 </tbody>
 </table>
+<hr />
+<h3 id="31-protocolo-nuevas-sedes-incluye-sede-san-marcos">3.1 PROTOCOLO NUEVAS SEDES (Incluye Sede San Marcos)</h3>
+<p>La SpA gestiona el ciclo completo de apertura de nuevas sedes bajo el modelo <strong>Propia (Flagship)</strong> o <strong>Franquiciada</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Actividades</th>
+<th>Responsable SpA</th>
+<th>Plazo</th>
+<th>Aprobación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Scouting</strong></td>
+<td>Análisis demográfico, competencia, arriendo, accesibilidad</td>
+<td>Maxi + Benjamín</td>
+<td>30 días</td>
+<td>Marco (GG)</td>
+</tr>
+<tr>
+<td><strong>2. LOI / Contrato</strong></td>
+<td>Firma LOI vinculante, fee setup, royalty, condiciones</td>
+<td>Marco + Maxi</td>
+<td>15 días</td>
+<td>Consejo Superior</td>
+</tr>
+<tr>
+<td><strong>3. Fit-out</strong></td>
+<td>Obras, tatami, equipamiento, branding, tech, conexiones</td>
+<td>Benjamín (Lead) + Franco</td>
+<td>45 días</td>
+<td>Marco + Shifu José C.</td>
+</tr>
+<tr>
+<td><strong>4. Onboarding</strong></td>
+<td>Contratación instructor/jefe sede, horarios, plataforma, stock merch</td>
+<td>Benjamín + Maxi</td>
+<td>21 días</td>
+<td>Marco</td>
+</tr>
+<tr>
+<td><strong>5. Lanzamiento</strong></td>
+<td>Marketing local, clase prueba, prensa, alianzas vecinales</td>
+<td>Maxi</td>
+<td>Día 1</td>
+<td>Consejo Operativo</td>
+</tr>
+<tr>
+<td><strong>6. Estabilización</strong></td>
+<td>Seguimiento KPIs semanales, ajuste horarios/precios, break-even</td>
+<td>Benjamín (Líder Sede)</td>
+<td>Mes 1-6</td>
+<td>Marco + Contador</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Sede San Marcos (Benjamín Leader):</strong> Aplica protocolo completo. Benjamín actúa como <strong>Líder Operativo Sede</strong> (no instructor) durante estabilización. Transición a 100% SpA cuando ingresos netos &gt;$8M/mes por 3 meses consecutivos.</p>
+</blockquote>
 <hr />
 <h3 id="4-honorarios-fee-structure">4. HONORARIOS (Fee Structure)</h3>
 <h4 id="41-fee-base-mensual-gestion-recurrente">4.1 Fee Base Mensual (Gestión Recurrente)</h4>
@@ -128,9 +193,11 @@
 </tr>
 </tbody>
 </table>
-<h4 id="44-fee-productos-merch-venta-por-club">4.4 Fee Productos / Merch (Venta por Club)</h4>
-<p><strong>{{FEE_MERCH_PORCENTAJE_NUM}}% sobre Ventas Netas Merch</strong> (canal Club: recepción, clases, eventos).<br />
-Canal E-commerce SpA: <strong>100% SpA</strong> (SpA asume costo logística, pago, devoluciones).</p>
+<h4 id="45-fee-gestion-instructores-club">4.5 Fee Gestión Instructores (Club)</h4>
+<p><strong>{{FEE_INSTRUCTORES_PORCENTAJE_NUM}}% sobre Honorarios Instructores Pagados</strong> (gestión administrativa: contratación, horarios, pagos, evaluaciones, certificaciones).</p>
+<blockquote>
+<p>Incluido en Fee Base 38% si volumen &lt; 10 instructores. Separado si &gt;10 instructores.</p>
+</blockquote>
 <hr />
 <h3 id="5-obligaciones-de-la-spa">5. OBLIGACIONES DE LA SpA</h3>
 <ul>
@@ -300,6 +367,8 @@ Canal E-commerce SpA: <strong>100% SpA</strong> (SpA asume costo logística, pag
 <li>Anexo 3: Presupuesto 2027 Club + Proyección Fee Base</li>
 <li>Anexo 4: Inventario Activos Club (Bienes, Marcas, Datos, Contratos)</li>
 <li>Anexo 5: Pólizas Seguros (RC Profesional, D&amp;O, Key-Man)</li>
+<li><strong>Anexo 6: Protocolo Nuevas Sedes (Scouting, Fit-out, Onboarding, Gobernanza, Transición)</strong></li>
+<li><strong>Anexo 7: Gestión Instructores (Contrato Tipo Boletas, Horarios, Evaluación, Certificaciones)</strong></li>
 </ul>
 <hr />
 <h3 id="15-valores-referenciales-para-completar">15. VALORES REFERENCIALES PARA COMPLETAR</h3>
@@ -332,6 +401,10 @@ Canal E-commerce SpA: <strong>100% SpA</strong> (SpA asume costo logística, pag
 <td><strong>15%</strong> ventas netas canal Club</td>
 </tr>
 <tr>
+<td><code>{{FEE_INSTRUCTORES_PORCENTAJE_NUM}}</code></td>
+<td><strong>3%</strong> honorarios instructores (incluido en Fee Base si &lt;10 instructores)</td>
+</tr>
+<tr>
 <td><code>{{FEE_SETUP_SEDE}}</code></td>
 <td>$4.000.000 CLP</td>
 </tr>
@@ -362,6 +435,18 @@ Canal E-commerce SpA: <strong>100% SpA</strong> (SpA asume costo logística, pag
 <tr>
 <td><code>{{VIGENCIA_ANIOS}}</code></td>
 <td>3 años</td>
+</tr>
+<tr>
+<td><code>{{SEDE_SAN_MARCOS_META_INGRESOS}}</code></td>
+<td>$8.000.000/mes netos</td>
+</tr>
+<tr>
+<td><code>{{SEDE_SAN_MARCOS_FITOUT_PLAZO}}</code></td>
+<td>45 días</td>
+</tr>
+<tr>
+<td><code>{{SEDE_SAN_MARCOS_BREAKEVEN_MES}}</code></td>
+<td>6</td>
 </tr>
 </tbody>
 </table>

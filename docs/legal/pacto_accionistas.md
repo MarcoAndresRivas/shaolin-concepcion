@@ -39,33 +39,38 @@ Marco Andrés Rivas Molina será **Gerente General mientras mantenga ≥25% part
 
 ### 2. COMPROMISOS OPERATIVOS
 
-#### 2.1 Dedicación Exclusiva (Full-Time)
-Franco, Benjamín, Maxi: **Dedicación full-time exclusiva** a SpA. Prohibido:
-- Empleo/servicios competidores (artes marciales, wellness, deportes)
-- Participación >5% en competidores
-- Uso información/confidencialidad SpA para fines propios
+#### 2.1 Dedicación y Roles Duales
 
-#### 2.2 KPIs Mínimos por Rol (Anexo 1 — Revisión Trimestral)
+**Franco, Maxi:** Dedicación full-time exclusiva a SpA. Prohibido empleo/servicios competidores, participación >5% en competidores, uso información confidencial para fines propios.
 
-| Socio | Área | KPIs Críticos (Ejemplos) |
-|-------|------|--------------------------|
+**Benjamín:** **Rol Dual Excepcional** — Socio SpA (20%) + Instructor Club + Future Sede "San Marcos" Leader.
+- **Como Socio SpA (Director Operaciones):** Dedicación ~60% tiempo. KPIs: Infraestructura Tech, Logística Sedes, Multi-tenancy, API Franquiciados, Setup Nuevas Sedes.
+- **Como Instructor Club (Dàshīxiōng):** Boletas honorarios $12-18k/hr líquida por horas dictadas. Gestionado técnicamente por Shifu José C., administrativamente por SpA.
+- **Como Future Sede Leader (San Marcos):** Responsable scouting, fit-out, onboarding, operación inicial. Transición a 100% SpA cuando sede facture >$8M/mes netos.
+
+> **Regla anti-conflicto:** Decisiones que afecten su sede (precios, horarios, instructores, presupuesto) requieren aprobación Marco (GG) + Shifu José C. (Dir. Técnico). No vota en Consejo Operativo sobre materias propias sede.
+
+#### 2.2 KPIs Mínimos por Rol (Revisión Trimestral)
+
+| Socio | Área | KPIs Críticos |
+|-------|------|---------------|
 | Marco | GG / Estrategia / Finanzas | EBITDA SpA, Cash flow, Expansión sedes, Relación HQ Argentina, Fundraising |
 | Franco | Operaciones / Logística / Producción | Ocupación sedes, Calidad eventos, Cumplimiento proveedores, Budget Ops |
-| Benjamín | Operaciones / Logística / Producción | Mismo que Franco (pareja operativa — KPIs compartidos + individuales) |
+| **Benjamín** | **Ops Tech / Infra / Sede San Marcos** | **Tech:** Uptime 99.5%, Deploy 0 downtime, Multi-tenancy live, API docs. **Sede San Marcos:** Scouting completado Q1, Fit-out <45 días, Break-even Mes 6, NPS >50. **Instructor:** Horas dictadas, Tasa retención alumnos su bloque >80%. |
 | Maxi | Comercial / Marketing / Productos | Ingresos merch/productos, CAC, LTV, Conversión leads, Nuevas alianzas/colegios |
 
 > **Incumplimiento 2 trimestres consecutivos** → Activación cláusula salida (ver 4.2).
 
-#### 2.3 Sueldos Base + Variables (Año 2027 — Revisión Anual)
+#### 2.3 Sueldos Base + Variables + Honorarios Instructor (Año 2027 — Revisión Anual)
 
-| Socio | Sueldo Base CLP/mes | Variable (Trimestral) | Condiciones Variable |
-|-------|---------------------|----------------------|----------------------|
-| Marco | ${{SUELDO_MARCO}} | 5-10% EBITDA SpA | EBITDA > 0, Cumplimiento KPIs GG |
-| Franco | ${{SUELDO_FRANCO}} | % Margen Eventos | Margen neto eventos > 25%, Calidad > 4.5/5 |
-| Benjamín | ${{SUELDO_BENJA}} | % Margen Eventos | Mismo que Franco |
-| Maxi | ${{SUELDO_MAXI}} | % Ventas Merch + % Nuevas Sedes | Ventas > ${{META_VENTAS_MES}}, 1+ alianza/sede trimestre |
+| Socio | Sueldo Base SpA CLP/mes | Variable SpA (Trimestral) | Condiciones Variable | Honorarios Instructor Club (Boletas) |
+|-------|------------------------|--------------------------|----------------------|--------------------------------------|
+| Marco | $1.800.000 | 5-10% EBITDA SpA | EBITDA > 0, Cumplimiento KPIs GG | — |
+| Franco | $1.350.000 | % Margen Eventos | Margen neto eventos > 25%, Calidad > 4.5/5 | — |
+| **Benjamín** | **$1.350.000** | **% Margen Eventos + % Sede San Marcos** | Margen eventos >25% + Sede San Marcos EBITDA >0 Mes 6 | **$12-18k/hr líquida** por horas dictadas (máx 30hrs/sem) |
+| Maxi | $1.150.000 | % Ventas Merch + % Nuevas Sedes | Ventas >$5M/mes, 1+ alianza/sede trimestre | — |
 
-> **Todos con contrato laboral indefinido, cotizaciones completas.** No boletas honorarios.
+> **Todos con contrato laboral indefinido SpA, cotizaciones completas.** Benjamín: contrato laboral SpA + boletas honorarios Club por horas clase. No superposición horaria (SpA: 9-15h / Clases: 18-21h).
 
 ---
 
@@ -143,6 +148,7 @@ Franco, Benjamín, Maxi: **Dedicación full-time exclusiva** a SpA. Prohibido:
 - Anexo 3: Contratos Tipo (Laborales, Prestación Servicios Club, Franquicia, Proveedores)
 - Anexo 4: Presupuesto 2027 Aprobado + Proyección 3 Años
 - Anexo 5: Póliza Key-Man Marco (Beneficiaria SpA, $200M)
+- **Anexo 6: Protocolo Sede San Marcos (Scouting, Fit-out, Onboarding, Gobernanza, Transición)**
 
 ---
 
@@ -158,6 +164,11 @@ Franco, Benjamín, Maxi: **Dedicación full-time exclusiva** a SpA. Prohibido:
 | `{{SUELDO_FRANCO}}` / `{{SUELDO_BENJA}}` | $1.350.000 |
 | `{{SUELDO_MAXI}}` | $1.150.000 |
 | `{{META_VENTAS_MES}}` | $5.000.000 |
+| `{{SEDE_SAN_MARCOS_META_INGRESOS}}` | $8.000.000/mes netos (transición 100% SpA) |
+| `{{SEDE_SAN_MARCOS_FITOUT_PLAZO}}` | 45 días |
+| `{{SEDE_SAN_MARCOS_BREAKEVEN_MES}}` | 6 |
+
+---
 
 ---
 **FIRMAS:** _________________________ (Marco) _________________________ (Franco) _________________________ (Benjamín) _________________________ (Maxi)  

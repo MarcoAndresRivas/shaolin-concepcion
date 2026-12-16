@@ -18,14 +18,13 @@
         pre code { background: none; padding: 0; color: inherit; }
         .header { text-align: center; margin-bottom: 40px; padding-bottom: 20px; border-bottom: 2px solid #c9a84c; }
         .meta { color: #666; font-size: 14px; }
-        .checklist { background: #fefef0; border-left: 4px solid #c9a84c; padding: 15px; margin: 20px 0; }
-        @media print { body { padding: 0; } .no-print { display: none; } }
+        @media print { body { padding: 0; } }
     </style>
 </head>
 <body>
     <div class="header">
-        <h1>Tienda SpA — Setup y Operación</h1>
-        <div class="meta">tienda.shaolinchile.cl | Shopify | Versión 1.0 | 2025-01-15</div>
+        <h1>Tienda SpA Setup - tienda.shaolinchile.cl</h1>
+        <div class="meta">Versión 1.0 | 2025-01-15 | Borrador para revisión</div>
     </div>
     <h1 id="tienda-spa-setup-y-operacion-tiendashaolinchilecl">TIENDA SpA — SETUP Y OPERACIÓN <code>tienda.shaolinchile.cl</code></h1>
 <h2 id="guia-completa-para-configuracion-migracion-y-operacion-dia-a-dia">Guía completa para configuración, migración y operación día a día</h2>
@@ -54,6 +53,17 @@
     │ • Envíos        │ │ • Registro   │ │ • Descuento vol. │
     │ • Devoluciones  │ │   semanal    │ │ • Envío directo  │
     └─────────────────┘ └──────────────┘ └──────────────────┘
+                              │
+                              ▼
+                    ┌─────────────────────────┐
+                    │   MULTI-LOCATION STOCK  │
+                    │  (Shopify Locations)    │
+                    ├─────────────────────────┤
+                    │ • Club Concepción       │
+                    │ • Sede San Marcos       │
+                    │ • Bodega Central SpA    │
+                    │ • Futuras Sedes         │
+                    └─────────────────────────┘
 </code></pre>
 <hr />
 <h2 id="2-checklist-setup-inicial-2-semanas">2. CHECKLIST SETUP INICIAL (2 SEMANAS)</h2>
@@ -164,21 +174,28 @@
 <td><strong>Martes</strong></td>
 <td>Apps Clave</td>
 <td>Marco</td>
-<td><strong>Klaviyo</strong> (email), <strong>Judge.me</strong> (reviews), <strong>Stock Sync</strong> (multi-sede futuro), <strong>B2B/Wholesale</strong> (colegios)</td>
+<td><strong>Klaviyo</strong> (email), <strong>Judge.me</strong> (reviews), <strong>Stock Sync</strong> (multi-sede), <strong>B2B/Wholesale</strong> (colegios)</td>
 <td>☐</td>
 </tr>
 <tr>
 <td><strong>Miércoles</strong></td>
-<td><strong>Stock Consignado Club</strong></td>
+<td><strong>Stock Consignado Club Concepción</strong></td>
 <td>Maxi + Franco/Benja</td>
 <td>Location "Club Concepción" → Asignar 20-30 und top-sellers (poleras, pantalones, guantes)</td>
 <td>☐</td>
 </tr>
 <tr>
 <td><strong>Miércoles</strong></td>
+<td><strong>Configurar Location "Sede San Marcos" (Preparación)</strong></td>
+<td>Maxi + Benjamín</td>
+<td>Settings → Locations → Add "Sede San Marcos" → Stock 0 (se llena en Mes 2-3)</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><strong>Miércoles</strong></td>
 <td>Hoja Conciliación Semanal</td>
 <td>Maxi</td>
-<td>Google Sheet compartido: SKU, Cantidad, Precio, Total, Fecha, Responsable recepción</td>
+<td>Google Sheet compartido: SKU, Cantidad, Precio, Total, Fecha, Responsable recepción, <strong>Location</strong></td>
 <td>☐</td>
 </tr>
 <tr>
@@ -219,7 +236,8 @@ botella-termica,Botella Térmica Shaolin 750ml,&quot;&lt;p&gt;Botella acero inox
 <p><strong>Campos clave:</strong> <code>Handle</code> (URL única), <code>Variant SKU</code> (código interno), <code>Variant Grams</code> (peso para envío), <code>Variant Inventory Qty</code> (stock), <code>Variant Price</code> (CLP sin decimales), <code>Image Src</code> (URL foto).</p>
 </blockquote>
 <hr />
-<h2 id="4-skus-consignados-club-inicial-20-30-unidades">4. SKUs CONSIGNADOS CLUB (INICIAL — 20-30 Unidades)</h2>
+<h2 id="4-skus-consignados-club-inicial-20-30-unidades-por-sede">4. SKUs CONSIGNADOS CLUB (INICIAL — 20-30 Unidades por Sede)</h2>
+<h3 id="club-concepcion-semana-2">Club Concepción (Semana 2)</h3>
 <table>
 <thead>
 <tr>
@@ -288,7 +306,7 @@ botella-termica,Botella Térmica Shaolin 750ml,&quot;&lt;p&gt;Botella acero inox
 <td>63%</td>
 </tr>
 <tr>
-<td><strong>TOTAL INICIAL</strong></td>
+<td><strong>TOTAL CONCEPCIÓN</strong></td>
 <td></td>
 <td></td>
 <td><strong>~92 unidades</strong></td>
@@ -298,8 +316,87 @@ botella-termica,Botella Térmica Shaolin 750ml,&quot;&lt;p&gt;Botella acero inox
 </tr>
 </tbody>
 </table>
+<h3 id="sede-san-marcos-mes-2-3-post-apertura">Sede San Marcos (Mes 2-3 — Post Apertura)</h3>
+<table>
+<thead>
+<tr>
+<th>SKU</th>
+<th>Producto</th>
+<th>Tallas/Variantes</th>
+<th>Cantidad Inicial</th>
+<th>Precio Venta</th>
+<th>COGS Estimado</th>
+<th>Margen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POL-NEG-S/M/L/XL</td>
+<td>Polera Negra</td>
+<td>S, M, L, XL</td>
+<td>3 c/u (12 total)</td>
+<td>$24.990</td>
+<td>$10.000</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>POL-BLA-S/M/L/XL</td>
+<td>Polera Blanca</td>
+<td>S, M, L, XL</td>
+<td>2 c/u (8 total)</td>
+<td>$24.990</td>
+<td>$10.000</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>PANT-NEG-S/M/L</td>
+<td>Pantalón Negro</td>
+<td>S, M, L</td>
+<td>3 c/u (9 total)</td>
+<td>$32.990</td>
+<td>$13.000</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>GUANT-ENT-UNI</td>
+<td>Guantes Entrenamiento</td>
+<td>Única</td>
+<td>6 pares</td>
+<td>$18.990</td>
+<td>$7.500</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>VEND-NEG/ROJ/BLA-450</td>
+<td>Vendas 4.5m</td>
+<td>Negro, Rojo, Blanco</td>
+<td>6 c/u (18 total)</td>
+<td>$5.990</td>
+<td>$2.000</td>
+<td>66%</td>
+</tr>
+<tr>
+<td>BOT-TER-NEG</td>
+<td>Botella Térmica 750ml</td>
+<td>Negro</td>
+<td>5 und</td>
+<td>$14.990</td>
+<td>$5.500</td>
+<td>63%</td>
+</tr>
+<tr>
+<td><strong>TOTAL SAN MARCOS</strong></td>
+<td></td>
+<td></td>
+<td><strong>~58 unidades</strong></td>
+<td></td>
+<td><strong>Inversión COGS ~$400k</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <blockquote>
-<p><strong>Reposición:</strong> Jueves semanal. Maxi revisa ventas → Franco/Benja reponen desde bodega SpA.</p>
+<p><strong>Reposición:</strong> Jueves semanal. Maxi revisa ventas por Location → Franco/Benja reponen desde bodega SpA. Transferencias entre Locations via Shopify Admin.</p>
 </blockquote>
 <hr />
 <h2 id="5-politicas-comerciales">5. POLÍTICAS COMERCIALES</h2>
@@ -345,9 +442,9 @@ botella-termica,Botella Térmica Shaolin 750ml,&quot;&lt;p&gt;Botella acero inox
 </tbody>
 </table>
 <hr />
-<h2 id="6-conciliacion-semanal-canal-club-proceso">6. CONCILIACIÓN SEMANAL CANAL CLUB (Proceso)</h2>
-<p><strong>Cuándo:</strong> Viernes 12:00 — <strong>Quién:</strong> Maxi + Recepción Club<br />
-<strong>Herramienta:</strong> Google Sheet <code>Conciliación_Merch_Club_YYYY_WW.xlsx</code></p>
+<h2 id="6-conciliacion-semanal-canal-club-proceso-multi-location">6. CONCILIACIÓN SEMANAL CANAL CLUB (Proceso Multi-Location)</h2>
+<p><strong>Cuándo:</strong> Viernes 12:00 — <strong>Quién:</strong> Maxi + Recepción Club (cada sede)<br />
+<strong>Herramienta:</strong> Google Sheet <code>Conciliación_Merch_Club_YYYY_WW.xlsx</code> (pestañas por Location)</p>
 <table>
 <thead>
 <tr>
@@ -359,37 +456,37 @@ botella-termica,Botella Térmica Shaolin 750ml,&quot;&lt;p&gt;Botella acero inox
 <tbody>
 <tr>
 <td>1</td>
-<td>Recepción Club envía: SKU, Cantidad Vendida, Precio Unitario, Total, Fecha, Vendedor</td>
-<td>Recepción</td>
+<td>Recepción cada sede envía: SKU, Cantidad Vendida, Precio Unitario, Total, Fecha, Vendedor, <strong>Location</strong></td>
+<td>Recepción (Concepción / San Marcos)</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Maxi verifica vs Location "Club Concepción" en Shopify (stock actual vs anterior)</td>
+<td>Maxi verifica vs Location correspondiente en Shopify (stock actual vs anterior)</td>
 <td>Maxi</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Si diferencia &gt;0: Anotar como "Pérdida/Regalo/Error" → Club paga COGS si pérdida</td>
+<td>Si diferencia &gt;0: Anotar como "Pérdida/Regalo/Error" → Sede paga COGS si pérdida</td>
 <td>Maxi</td>
 </tr>
 <tr>
 <td>4</td>
-<td>Maxi calcula: <strong>Ventas Netas = Total Bruto - Devoluciones</strong></td>
+<td>Maxi calcula por Location: <strong>Ventas Netas = Total Bruto - Devoluciones</strong></td>
 <td>Maxi</td>
 </tr>
 <tr>
 <td>5</td>
-<td><strong>Fee Club 15% = Ventas Netas × 0.15</strong></td>
+<td><strong>Fee Club 15% = Ventas Netas × 0.15</strong> (por Location)</td>
 <td>Maxi</td>
 </tr>
 <tr>
 <td>6</td>
-<td>Maxi genera reporte PDF + envía a Contador SpA + Club</td>
+<td>Maxi genera reporte PDF consolidado + por Location → envía a Contador SpA + Club</td>
 <td>Maxi</td>
 </tr>
 <tr>
 <td>7</td>
-<td>Contador SpA emite <strong>Factura Exenta</strong> a Club: "Fee Merch Canal Club 15% - Semana WW"</td>
+<td>Contador SpA emite <strong>Factura Exenta</strong> a Club: "Fee Merch Canal Club 15% - Semana WW" (detalle por sede)</td>
 <td>Contador</td>
 </tr>
 <tr>
@@ -399,7 +496,12 @@ botella-termica,Botella Térmica Shaolin 750ml,&quot;&lt;p&gt;Botella acero inox
 </tr>
 <tr>
 <td>9</td>
-<td>Franco/Benja reponen stock según ventas (jueves siguiente)</td>
+<td>Franco/Benja reponen stock según ventas por Location (jueves siguiente)</td>
+<td>Franco/Benja</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Transferencias entre Locations</strong> (Bodega Central → Sedes) via Shopify Admin → Inventory → Transfers</td>
 <td>Franco/Benja</td>
 </tr>
 </tbody>
@@ -666,7 +768,7 @@ Mismos productos, mismos precios, envío a todo Chile o retiro en sede.<br />
 </tbody>
 </table>
 <hr />
-<h2 id="12-escalabilidad-futura-franquicias">12. ESCALABILIDAD FUTURA (Franquicias)</h2>
+<h2 id="12-escalabilidad-futura-franquicias-sedes-propias">12. ESCALABILIDAD FUTURA (Franquicias + Sedes Propias)</h2>
 <table>
 <thead>
 <tr>
@@ -678,12 +780,12 @@ Mismos productos, mismos precios, envío a todo Chile o retiro en sede.<br />
 <tbody>
 <tr>
 <td><strong>Fase 1 (Actual)</strong></td>
-<td>Single store <code>tienda.shaolinchile.cl</code> + Location "Club Concepción"</td>
+<td>Single store <code>tienda.shaolinchile.cl</code> + Locations: "Club Concepción", "Sede San Marcos", "Bodega Central SpA"</td>
 <td>Maxi</td>
 </tr>
 <tr>
-<td><strong>Fase 2 (Sede 2)</strong></td>
-<td>Agregar Location "Sede Santiago" → Stock compartido / Transferencias entre locations</td>
+<td><strong>Fase 2 (Sede 3+)</strong></td>
+<td>Agregar Locations por nueva sede → Stock compartido / Transferencias entre locations / Reglas reposición automáticas</td>
 <td>Maxi + Franco/Benja</td>
 </tr>
 <tr>
@@ -698,6 +800,9 @@ Mismos productos, mismos precios, envío a todo Chile o retiro en sede.<br />
 </tr>
 </tbody>
 </table>
+<blockquote>
+<p><strong>Regla:</strong> Cada sede propia = 1 Location en Shopify. Franquiciados = sub-cuenta o store separado con sync automático a SpA master.</p>
+</blockquote>
 <hr />
 <h2 id="13-checklist-gono-go-lanzamiento-viernes-semana-2">13. CHECKLIST GO/NO-GO LANZAMIENTO (Viernes Semana 2)</h2>
 <table>

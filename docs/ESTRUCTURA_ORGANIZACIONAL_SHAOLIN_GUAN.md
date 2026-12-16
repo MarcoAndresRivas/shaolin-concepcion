@@ -43,7 +43,7 @@
 |-------|-----------------|------------|------------|----------|
 | **Marco Andrés Rivas Molina** | **40%** | **Gerente General / Socio Controlador** | Full-time | Laboral indefinido |
 | **Franco** | **20%** | **Director Operaciones / Socio** (Logística + Producción + Medios) | Full-time | Laboral indefinido |
-| **Benjamín** | **20%** | **Director Operaciones / Socio** (Logística + Producción + Medios) | Full-time | Laboral indefinido |
+| **Benjamín** | **20%** | **Director Operaciones / Socio** (Tech + Infra + **Sede San Marcos Leader**) + **Instructor Club (Dàshīxiōng)** | SpA ~60% / Clases ~40% | Laboral indefinido SpA + Boletas Club |
 | **Maxi** | **20%** | **Director Comercial & Marketing / Socio** (Productos, Precios, Captación, Alianzas) | Full-time | Laboral indefinido |
 
 > **Total: 1.000.000 acciones** — Marco 400.000 / Franco 200.000 / Benjamín 200.000 / Maxi 200.000
@@ -97,6 +97,15 @@
 │ • Calendario anual    │ │ • Tech soporte sedes  │ │ • Alianzas B2B/Franq. │
 │ • Seguridad sala      │ │ • Proveedores         │ │ • Benchmarking/Precios│
 └───────────────────────┘ └───────────────────────┘ └───────────────────────┘
+                                    │
+                                    ▼
+                    ┌───────────────────────────────┐
+                    │     SEDE SAN MARCOS           │
+                    │   (Benjamín — Leader Dual)    │
+                    │  • Scouting / Fit-out / Launch│
+                    │  • Operación estabilización   │
+                    │  • Transición 100% SpA @ $8M/m│
+                    └───────────────────────────────┘
 ```
 
 ---
@@ -132,17 +141,18 @@
 
 ---
 
-### BENJAMÍN — DIRECTOR OPERACIONES (20%) — LOGÍSTICA + PRODUCCIÓN + MEDIOS
+### BENJAMÍN — DIRECTOR OPERACIONES (20%) — TECH + INFRA + SEDE SAN MARCOS + INSTRUCTOR CLUB
 
 | Área | Responsabilidades Clave | KPIs Principales |
 |------|------------------------|------------------|
-| **Logística Sedes** | (Compartido con Franco) — Lidera: Concepción sede principal, nuevas sedes fit-out, inventario fijo | Mismos KPIs que Franco |
-| **Producción Eventos/Seminarios** | (Compartido con Franco) — Lidera: Coordinación proveedores, logística asistentes, credenciales, seguros | Mismos KPIs que Franco |
-| **Medios / Contenido** | (Compartido con Franco) — Lidera: Edición video, post-producción, archivo, licenciamiento contenido | Mismos KPIs que Franco |
-| **Infraestructura Tech** | (Lead) — Servidores, base de datos, deploy, CI/CD, seguridad, integraciones API, multi-tenancy | Uptime 99.5%, Deploy 0 downtime, 0 vulnerabilidades críticas |
+| **Infraestructura Tech (Lead SpA)** | Servidores, base de datos, deploy, CI/CD, seguridad, integraciones API, multi-tenancy, API franquiciados | Uptime 99.5%, Deploy 0 downtime, 0 vulnerabilidades críticas, Multi-tenancy live Semana 6 |
+| **Logística Sedes / Fit-out (SpA)** | Nuevas sedes fit-out (tatami, equipamiento, branding, tech), inventario fijo, proveedores locales | Fit-out <45 días, Costo m² < benchmark, 0 incidentes |
+| **Sede San Marcos (Leader Dual)** | **Fase 1 (Scouting/Launch):** Análisis ubicación, LOI, fit-out, onboarding, marketing lanzamiento. **Fase 2 (Estabilización):** Operación diaria, KPIs semanales, ajuste horarios/precios, break-even Mes 6. **Fase 3 (Transición):** Autonomía operativa 100% SpA cuando ingresos netos >$8M/mes x3 meses. | Scouting Q1, Fit-out <45d, Break-even Mes 6, NPS >50, Transición @ $8M/mes netos |
+| **Instructor Club (Dàshīxiōng)** | Dictar clases según programa, asistencia, seguridad, reporte progreso alumnos. Horario: 18-21h (no superpuesto con SpA 9-15h). | Horas dictadas, Tasa retención alumnos su bloque >80%, 0 incidentes seguridad |
 
-> **Reporta a:** Marco (GG) — Mismas instancias que Franco.  
-> **Diferenciación Franco/Benjamín:** Franco = cara externa, producción en terreno, relaciones proveedores. Benjamín = sistemas, infra, post-producción, escalabilidad técnica. **Deciden juntos en operaciones.**
+> **Reporta a:** Marco (GG) — Daily Standup 09:00 + Semanal Tech Miércoles 10:00 + Semanal Sede San Marcos (cuando activa).
+> **Regla anti-conflicto:** Decisiones propias sede (precios, horarios, instructores, presupuesto) requieren aprobación Marco + Shifu José C. No vota en Consejo Operativo sobre materias propias sede.
+> **Diferenciación Franco/Benjamín:** Franco = cara externa, producción eventos, logística sedes existentes, relaciones proveedores. Benjamín = sistemas/infra, nuevas sedes (setup), San Marcos leader, instructor. **Deciden juntos en operaciones compartidas.**
 
 ---
 
@@ -232,6 +242,10 @@
 | **H5: Primera Franquicia / Sede Licenciada LOI** | Mes 2 | Maxi + Marco | LOI vinculante, Fee Setup pagado, Onboarding iniciado |
 | **H6: Primer Seminario "Estilo China" Ejecutado** | Mes 3 | Franco/Benja + Maxi | 30+ asistentes, Margen >25%, Contenido grabado |
 | **H7: Break-even SpA (EBITDA ≥ 0)** | Mes 6-9 | Marco + Contador | 3 meses consecutivos EBITDA positivo |
+| **H8: Sede San Marcos — Scouting + LOI Firmado** | Mes 1 | Benjamín + Maxi | Ubicación confirmada, LOI firmado, Fee Setup pagado |
+| **H9: Sede San Marcos — Fit-out Completado** | Mes 2 | Benjamín (Lead) + Franco | Tatami, equipamiento, tech, branding listo para apertura |
+| **H10: Sede San Marcos — Apertura + Primeros Alumnos** | Mes 3 | Benjamín (Leader) | Clases activas, 20+ alumnos, horarios definidos |
+| **H11: Sede San Marcos — Break-even Mes 6** | Mes 6-9 | Benjamín + Marco + Contador | Ingresos netos >$8M/mes x3 meses → Transición 100% SpA |
 
 ---
 

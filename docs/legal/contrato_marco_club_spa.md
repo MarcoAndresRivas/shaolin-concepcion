@@ -35,6 +35,24 @@ La SpA prestará al Club los **Servicios de Gestión Integral** descritos en el 
 | **Expansión / Franquicias** | Scouting, modelado, kit réplica, onboarding, soporte continuo, royalty collection |
 | **Legal / Compliance** | Contratos, RGPD/Ley 19.628, propiedad intelectual, seguros, prevención lavado activos |
 | **Relaciones Internacionales** | Coordinación HQ Argentina, Embajada China, Instituto Confucio, viajes Dengfeng |
+| **Gestión Instructores (Club)** | Contratación boletas, horarios, pagos, evaluación desempeño, certificaciones DGMN |
+
+---
+
+### 3.1 PROTOCOLO NUEVAS SEDES (Incluye Sede San Marcos)
+
+La SpA gestiona el ciclo completo de apertura de nuevas sedes bajo el modelo **Propia (Flagship)** o **Franquiciada**:
+
+| Fase | Actividades | Responsable SpA | Plazo | Aprobación |
+|------|-------------|-----------------|-------|------------|
+| **1. Scouting** | Análisis demográfico, competencia, arriendo, accesibilidad | Maxi + Benjamín | 30 días | Marco (GG) |
+| **2. LOI / Contrato** | Firma LOI vinculante, fee setup, royalty, condiciones | Marco + Maxi | 15 días | Consejo Superior |
+| **3. Fit-out** | Obras, tatami, equipamiento, branding, tech, conexiones | Benjamín (Lead) + Franco | 45 días | Marco + Shifu José C. |
+| **4. Onboarding** | Contratación instructor/jefe sede, horarios, plataforma, stock merch | Benjamín + Maxi | 21 días | Marco |
+| **5. Lanzamiento** | Marketing local, clase prueba, prensa, alianzas vecinales | Maxi | Día 1 | Consejo Operativo |
+| **6. Estabilización** | Seguimiento KPIs semanales, ajuste horarios/precios, break-even | Benjamín (Líder Sede) | Mes 1-6 | Marco + Contador |
+
+> **Sede San Marcos (Benjamín Leader):** Aplica protocolo completo. Benjamín actúa como **Líder Operativo Sede** (no instructor) durante estabilización. Transición a 100% SpA cuando ingresos netos >$8M/mes por 3 meses consecutivos.
 
 ---
 
@@ -66,9 +84,10 @@ La SpA prestará al Club los **Servicios de Gestión Integral** descritos en el 
 | **Royalty Continuo** (Gestión continua, plataforma, soporte, marca) | {{ROYALTY_PORCENTAJE_NUM}}% Ingresos Netos Sede Nueva |
 | **Duración Royalty** | {{ROYALTY_ANIOS}} años (luego renegociación) |
 
-#### 4.4 Fee Productos / Merch (Venta por Club)
-**{{FEE_MERCH_PORCENTAJE_NUM}}% sobre Ventas Netas Merch** (canal Club: recepción, clases, eventos).  
-Canal E-commerce SpA: **100% SpA** (SpA asume costo logística, pago, devoluciones).
+#### 4.5 Fee Gestión Instructores (Club)
+**{{FEE_INSTRUCTORES_PORCENTAJE_NUM}}% sobre Honorarios Instructores Pagados** (gestión administrativa: contratación, horarios, pagos, evaluaciones, certificaciones).
+
+> Incluido en Fee Base 38% si volumen < 10 instructores. Separado si >10 instructores.
 
 ---
 
@@ -171,6 +190,8 @@ Válidas por email certificado / carta certificada / entrega personal en domicil
 - Anexo 3: Presupuesto 2027 Club + Proyección Fee Base
 - Anexo 4: Inventario Activos Club (Bienes, Marcas, Datos, Contratos)
 - Anexo 5: Pólizas Seguros (RC Profesional, D&O, Key-Man)
+- **Anexo 6: Protocolo Nuevas Sedes (Scouting, Fit-out, Onboarding, Gobernanza, Transición)**
+- **Anexo 7: Gestión Instructores (Contrato Tipo Boletas, Horarios, Evaluación, Certificaciones)**
 
 ---
 
@@ -183,6 +204,7 @@ Válidas por email certificado / carta certificada / entrega personal en domicil
 | `{{FEE_BASE_MAXIMO}}` | $8.000.000 CLP/mes |
 | `{{FEE_EVENTOS_PORCENTAJE_NUM}}` | **18%** margen neto evento |
 | `{{FEE_MERCH_PORCENTAJE_NUM}}` | **15%** ventas netas canal Club |
+| `{{FEE_INSTRUCTORES_PORCENTAJE_NUM}}` | **3%** honorarios instructores (incluido en Fee Base si <10 instructores) |
 | `{{FEE_SETUP_SEDE}}` | $4.000.000 CLP |
 | `{{ROYALTY_PORCENTAJE_NUM}}` | **8%** ingresos netos sede nueva |
 | `{{ROYALTY_ANIOS}}` | 3 años |
@@ -191,6 +213,9 @@ Válidas por email certificado / carta certificada / entrega personal en domicil
 | `{{PENALIDAD_RETRASO_SEDE}}` | $50.000/día |
 | `{{TITULAR_MARCA}}` | **Shaolin Guan Management SpA** |
 | `{{VIGENCIA_ANIOS}}` | 3 años |
+| `{{SEDE_SAN_MARCOS_META_INGRESOS}}` | $8.000.000/mes netos |
+| `{{SEDE_SAN_MARCOS_FITOUT_PLAZO}}` | 45 días |
+| `{{SEDE_SAN_MARCOS_BREAKEVEN_MES}}` | 6 |
 
 ---
 **FIRMAS:**

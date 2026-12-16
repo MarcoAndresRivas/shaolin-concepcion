@@ -47,16 +47,21 @@
 
 ---
 
-### FASE 4: EXPANSIÓN Y ESCALADA (Mes 2-6)
+### FASE 4: EXPANSIÓN Y ESCALADA (Mes 1-6)
 
 | # | Tarea | Responsable | Plazo | Estado | Comentarios |
 |---|-------|-------------|-------|--------|-------------|
 | 4.1 | Reunión HQ Argentina (Validar modelo, Obtener manuales, Kits marca) | Marco + Shifu José C. | Mes 1 | ☐ | Agenda: Programa técnico, Exámenes, Seminarios, Viajes, Franquicias, Marca |
-| 4.2 | Scouting Sedes: Santiago, Viña del Mar, Talca, Concepción Norte | Maxi + Franco/Benja | Mes 1-2 | ☐ | Criterios: Densidad población, Competencia, Arriendo <$1.5M/m², Acceso transporte |
-| 4.3 | LOI Primera Franquicia / Sede Licenciada (Santiago objetivo) | Maxi + Marco | Mes 2 | ☐ | Fee Setup $4M + Royalty 8% 3 años. Contrato tipo franquicia listo. |
-| 4.4 | Lanzamiento E-commerce Merch (SpA 100%) | Maxi + Dev | Mes 2 | ☐ | Shopify/WooCommerce integrado plataforma. Stock inicial $2M. |
-| 4.5 | Primer Seminario "Estilo China" Q2 2027 (Producción SpA) | Franco/Benja + Maxi | Mes 3 | ☐ | Presupuesto $3M, Meta 30 asistentes, Margen >25%. Grabación para producto digital. |
-| 4.6 | Sistema Grados/Exámenes 2027 (Calendario + Certificación Duanpin) | Shifu José C. + Marco | Mes 1 | ☐ | 3 exámenes/año. Fee examen 30% Shifu / 20% Benja (según manual gobernanza). |
+| **4.2** | **Scouting Sede San Marcos (Concepción Norte/Sur)** | **Benjamín + Maxi** | **Mes 1** | ☐ | **Criterios: Densidad población, Competencia, Arriendo <$1.5M/m², Transporte, 200m²+** |
+| **4.3** | **LOI Sede San Marcos Firmado + Fee Setup Pagado** | **Benjamín + Marco** | **Mes 1** | ☐ | **Fee Setup $4M + Royalty 8% 3 años. Contrato tipo sede propia listo.** |
+| 4.4 | Scouting Sedes: Santiago, Viña del Mar, Talca, Concepción Norte | Maxi + Franco/Benja | Mes 1-2 | ☐ | Criterios: Densidad población, Competencia, Arriendo <$1.5M/m², Acceso transporte |
+| 4.5 | LOI Primera Franquicia / Sede Licenciada (Santiago objetivo) | Maxi + Marco | Mes 2 | ☐ | Fee Setup $4M + Royalty 8% 3 años. Contrato tipo franquicia listo. |
+| **4.6** | **Sede San Marcos — Fit-out Completo (Tatami, Equip, Tech, Branding)** | **Benjamín (Lead) + Franco** | **Mes 2** | ☐ | **Obras, tatami 100m², equipamiento, red, cámaras, POS, señalética, inauguración** |
+| 4.7 | Lanzamiento E-commerce Merch (SpA 100%) | Maxi + Dev | Mes 2 | ☐ | Shopify/WooCommerce integrado plataforma. Stock inicial $2M. |
+| **4.8** | **Sede San Marcos — Apertura + Primeros Alumnos (20+)** | **Benjamín (Leader)** | **Mes 3** | ☐ | **Clases activas, horarios definidos, instructor jefe (Benjamín), marketing local** |
+| 4.9 | Primer Seminario "Estilo China" Q2 2027 (Producción SpA) | Franco/Benja + Maxi | Mes 3 | ☐ | Presupuesto $3M, Meta 30 asistentes, Margen >25%. Grabación para producto digital. |
+| 4.10 | Sistema Grados/Exámenes 2027 (Calendario + Certificación Duanpin) | Shifu José C. + Marco | Mes 1 | ☐ | 3 exámenes/año. Fee examen 30% Shifu / 20% Benja (según manual gobernanza). |
+| **4.11** | **Sede San Marcos — Break-even Mes 6 (Transición 100% SpA)** | **Benjamín + Marco + Contador** | **Mes 6-9** | ☐ | **Ingresos netos >$8M/mes x3 meses → Autonomía operativa total SpA** |
 
 ---
 
@@ -89,8 +94,12 @@
 | **H5: Primera Franquicia / Sede Licenciada LOI Firmado** | Mes 2 | Maxi + Marco | LOI vinculante, Fee Setup pagado, Onboarding iniciado | ☐ |
 | **H6: Primer Seminario "Estilo China" Ejecutado** | Mes 3 | Franco/Benja + Maxi | 30+ asistentes, Margen >25%, Contenido grabado | ☐ |
 | **H7: Break-even SpA (EBITDA ≥ 0)** | Mes 6-9 | Marco + Contador | 3 meses consecutivos EBITDA positivo | ☐ |
-| **H8: 200 Alumnos Totales Ecosistema (Todas Sedes)** | Dic 2027 | Todo el equipo | Activos, pagando, NPS >50 | ☐ |
-| **H9: Pipeline Expansión 2028: 3+ LOIs / 2 Sedes Confirmadas** | Dic 2027 | Maxi + Marco | Contratos tipo listos, Capital reservado | ☐ |
+| **H8: Sede San Marcos — Scouting + LOI Firmado** | Mes 1 | Benjamín + Maxi | Ubicación confirmada, LOI firmado, Fee Setup pagado | ☐ |
+| **H9: Sede San Marcos — Fit-out Completado** | Mes 2 | Benjamín (Lead) + Franco | Tatami, equipamiento, tech, branding listo para apertura | ☐ |
+| **H10: Sede San Marcos — Apertura + Primeros Alumnos** | Mes 3 | Benjamín (Leader) | Clases activas, 20+ alumnos, horarios definidos | ☐ |
+| **H11: Sede San Marcos — Break-even Mes 6** | Mes 6-9 | Benjamín + Marco + Contador | Ingresos netos >$8M/mes x3 meses → Transición 100% SpA | ☐ |
+| **H12: 200 Alumnos Totales Ecosistema (Todas Sedes)** | Dic 2027 | Todo el equipo | Activos, pagando, NPS >50 | ☐ |
+| **H13: Pipeline Expansión 2028: 3+ LOIs / 2 Sedes Confirmadas** | Dic 2027 | Maxi + Marco | Contratos tipo listos, Capital reservado | ☐ |
 
 ---
 

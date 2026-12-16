@@ -12,6 +12,7 @@
 | Variable | Conservador | Base | Agresivo |
 |----------|-------------|------|----------|
 | Alumnos activos promedio (Concepción) | 80 | 110 | 150 |
+| Alumnos activos promedio (San Marcos - Q3) | 0 | 40 | 70 |
 | Mensualidad promedio (CLP) | $65.000 | $75.000 | $85.000 |
 | Matrícula nuevos (CLP) | $40.000 | $50.000 | $60.000 |
 | Nuevos alumnos/mes (neto churn) | 5 | 8 | 12 |
@@ -20,7 +21,8 @@
 | Patrocinios/Donaciones | $500.000 | $1.500.000 | $3.000.000 |
 | Seminarios/Eventos (ingresos brutos) | $8.000.000 | $15.000.000 | $25.000.000 |
 | Merch/Productos (ventas netas Club) | $3.000.000 | $6.000.000 | $10.000.000 |
-| Nueva Sede (Santiago - Q3) | No | Sí (60 alumnos) | Sí (100 alumnos) |
+| Nueva Sede (San Marcos - Q3) | No | Sí (40 alumnos) | Sí (70 alumnos) |
+| Nueva Sede (Santiago - Q4) | No | No | Sí (50 alumnos) |
 
 ---
 
@@ -29,32 +31,39 @@
 | Concepto | Conservador | Base | Agresivo |
 |----------|-------------|------|----------|
 | **INGRESOS** | | | |
-| Cuotas Mensuales | $62.400.000 | $99.000.000 | $153.000.000 |
+| Cuotas Mensuales (Concepción) | $62.400.000 | $99.000.000 | $153.000.000 |
+| Cuotas Mensuales (San Marcos Q3-Q4) | $0 | $18.000.000 | $42.000.000 |
 | Matrículas | $2.400.000 | $4.800.000 | $8.640.000 |
+| Matrículas San Marcos | $0 | $2.000.000 | $4.200.000 |
 | Subvenciones | $2.000.000 | $4.000.000 | $6.000.000 |
 | Patrocinios/Donaciones | $500.000 | $1.500.000 | $3.000.000 |
 | Seminarios/Eventos (Brutos) | $8.000.000 | $15.000.000 | $25.000.000 |
 | Merch/Productos (Netos Club) | $3.000.000 | $6.000.000 | $10.000.000 |
-| **TOTAL INGRESOS BRUTOS** | **$78.300.000** | **$130.300.000** | **$205.640.000** |
+| **TOTAL INGRESOS BRUTOS** | **$78.300.000** | **$150.300.000** | **$251.840.000** |
 | | | | |
 | **COSTOS DIRECTOS (Sede — 40% Fondo Intocable)** | | | |
-| Arriendo + Gastos Comunes (40m²) | $12.000.000 | $12.000.000 | $12.000.000 |
+| Arriendo + Gastos Comunes (Concepción 40m²) | $12.000.000 | $12.000.000 | $12.000.000 |
+| Arriendo + Gastos Comunes (San Marcos 100m² Q3-Q4) | $0 | $6.000.000 | $9.000.000 |
 | Tatami / Equipamiento / Insumos | $2.400.000 | $3.000.000 | $4.000.000 |
+| Tatami / Equipamiento San Marcos (inicial) | $0 | $2.000.000 | $2.500.000 |
 | Boletas Monitores (Horas clase) | $8.000.000 | $12.000.000 | $18.000.000 |
+| Boletas Monitores San Marcos | $0 | $3.600.000 | $6.000.000 |
 | Servicios Básicos / Aseo / Seguros | $1.800.000 | $2.200.000 | $3.000.000 |
-| **TOTAL COSTOS SEDE** | **$24.200.000** | **$29.200.000** | **$37.000.000** |
+| Servicios Básicos San Marcos | $0 | $1.200.000 | $1.500.000 |
+| **TOTAL COSTOS SEDE** | **$24.200.000** | **$42.000.000** | **$56.000.000** |
 | | | | |
-| **FEE GESTIÓN SpA (38% Ingresos Netos*)** | **$19.800.000** | **$34.500.000** | **$57.200.000** |
+| **FEE GESTIÓN SpA (38% Ingresos Netos*)** | **$19.800.000** | **$39.800.000** | **$69.500.000** |
 | *Ingresos Netos = Brutos - Devoluciones (3%) - Becas (2%) | | | |
 | | | | |
 | **GASTOS PROPIOS CLUB (Buffer 22%)** | | | |
 | Marketing Local / Activaciones | $1.200.000 | $2.000.000 | $3.500.000 |
+| Marketing San Marcos | $0 | $1.000.000 | $1.500.000 |
 | Capacitación / Certificaciones DGMN | $500.000 | $800.000 | $1.200.000 |
 | Imprevistos / Reserva | $1.500.000 | $2.500.000 | $4.000.000 |
-| **TOTAL GASTOS CLUB** | **$3.200.000** | **$5.300.000** | **$8.700.000** |
+| **TOTAL GASTOS CLUB** | **$3.200.000** | **$6.300.000** | **$10.200.000** |
 | | | | |
-| **RESULTADO CLUB (Superávit/Déficit)** | **$31.100.000** | **$61.300.000** | **$102.740.000** |
-| **Margen Club** | **39.7%** | **47.0%** | **50.0%** |
+| **RESULTADO CLUB (Superávit/Déficit)** | **$31.100.000** | **$62.200.000** | **$116.140.000** |
+| **Margen Club** | **39.7%** | **41.4%** | **46.1%** |
 
 > **Nota:** El "Resultado Club" NO es utilidad distribuible (sin fines de lucro). Debe reinvertirse en: mejoras sede, equipamiento, becas, reservas, expansión Club.
 
@@ -65,13 +74,15 @@
 | Concepto | Conservador | Base | Agresivo |
 |----------|-------------|------|----------|
 | **INGRESOS SpA** | | | |
-| Fee Base Club (38% Netos) | $19.800.000 | $34.500.000 | $57.200.000 |
+| Fee Base Club (38% Netos) | $19.800.000 | $39.800.000 | $69.500.000 |
 | Fee Eventos (18% Margen Neto Eventos) | $1.080.000 | $2.430.000 | $4.500.000 |
 | Fee Merch Club (15% Ventas Netas) | $450.000 | $900.000 | $1.500.000 |
 | E-commerce Merch (100% SpA - Neto) | $1.500.000 | $3.500.000 | $6.000.000 |
-| Setup Nueva Sede (Único) | $0 | $4.000.000 | $6.000.000 |
-| Royalty Sede Nueva (8% Ingresos Netos Sede) | $0 | $3.000.000 | $6.000.000 |
-| **TOTAL INGRESOS SpA** | **$22.830.000** | **$48.330.000** | **$81.200.000** |
+| Setup Nueva Sede San Marcos (Único) | $0 | $4.000.000 | $4.000.000 |
+| Setup Nueva Sede Santiago (Único) | $0 | $0 | $4.000.000 |
+| Royalty Sede San Marcos (8% Ingresos Netos) | $0 | $2.160.000 | $5.040.000 |
+| Royalty Sede Santiago (8% Ingresos Netos) | $0 | $0 | $2.400.000 |
+| **TOTAL INGRESOS SpA** | **$22.830.000** | **$52.790.000** | **$96.940.000** |
 | | | | |
 | **COSTOS FIJOS (Sueldos + Overhead)** | | | |
 | Sueldos 4 Socios (Base + Cotizaciones 1.7x) | $14.400.000 | $16.800.000 | $19.200.000 |
@@ -85,31 +96,32 @@
 | **COSTOS VARIABLES (Eventos / Merch / Expansión)** | | | |
 | Producción Eventos (Costo directo) | $6.400.000 | $11.200.000 | $18.000.000 |
 | COGS Merch (E-commerce + Stock) | $900.000 | $2.100.000 | $3.600.000 |
-| Costos Setup Nueva Sede | $0 | $2.500.000 | $3.500.000 |
-| **TOTAL COSTOS VARIABLES** | **$7.300.000** | **$15.800.000** | **$25.100.000** |
+| Costos Setup San Marcos | $0 | $2.500.000 | $2.500.000 |
+| Costos Setup Santiago | $0 | $0 | $2.500.000 |
+| **TOTAL COSTOS VARIABLES** | **$7.300.000** | **$15.800.000** | **$26.600.000** |
 | | | | |
-| **EBITDA SpA** | **-$8.490.000** | **$2.790.000** | **$20.140.000** |
-| **Margen EBITDA** | **-37.2%** | **5.8%** | **24.8%** |
+| **EBITDA SpA** | **-$8.490.000** | **$7.250.000** | **$34.380.000** |
+| **Margen EBITDA** | **-37.2%** | **13.7%** | **35.5%** |
 | | | | |
 | D&A (Equipos, Tech, Mejoras) | $1.200.000 | $1.800.000 | $2.500.000 |
 | Intereses / Financiamiento | $0 | $0 | $0 |
-| Impuesto 1ra Categoría (25% Base Imponible) | $0 | $250.000 | $4.400.000 |
-| **UTILIDAD NETA SpA** | **-$9.690.000** | **$740.000** | **$13.240.000** |
+| Impuesto 1ra Categoría (25% Base Imponible) | $0 | $1.360.000 | $7.970.000 |
+| **UTILIDAD NETA SpA** | **-$9.690.000** | **$4.090.000** | **$23.910.000** |
 
 ---
 
 ## DIVIDENDOS PROYECTADOS (Si Utilidad Neta > 0 y Política 50% Distribución)
 
-| Socio | % | Conservador | Base (50% dist = $370k) | Agresivo (50% dist = $6.62M) |
-|-------|----|-------------|--------------------------|------------------------------|
-| **Marco** | 40% | $0 | **$148.000** | **$2.65M** |
-| **Franco** | 20% | $0 | **$74.000** | **$1.32M** |
-| **Benjamín** | 20% | $0 | **$74.000** | **$1.32M** |
-| **Maxi** | 20% | $0 | **$74.000** | **$1.32M** |
+| Socio | % | Conservador | Base (50% dist = $2.05M) | Agresivo (50% dist = $11.96M) |
+|-------|----|-------------|--------------------------|-------------------------------|
+| **Marco** | 40% | $0 | **$818.000** | **$4.78M** |
+| **Franco** | 20% | $0 | **$409.000** | **$2.39M** |
+| **Benjamín** | 20% | $0 | **$409.000** | **$2.39M** |
+| **Maxi** | 20% | $0 | **$409.000** | **$2.39M** |
 
 > **Año 1 (Conservador): SpA en pérdida → 0% dividendos, 100% reinversión.**  
-> **Año 1 (Base): SpA equilibrada → $740k utilidad → $370k dividendos (simbólico, refuerza cultura).**  
-> **Año 1 (Agresivo): SpA rentable → $6.6M dividendos → dinero real a socios.**
+> **Año 1 (Base): SpA rentable → $4.09M utilidad → $2.05M dividendos (dinero real a socios).**  
+> **Año 1 (Agresivo): SpA muy rentable → $23.9M utilidad → $11.96M dividendos (dinero real significativo).**
 
 ---
 
@@ -123,14 +135,14 @@
 | Abr | $9.8M | $3.7M | $2.4M | $1.4M | $0.5M | $5.2M |
 | May | $10.5M | $4.0M | $2.4M | $1.4M | $0.6M | $7.3M |
 | Jun | $11.2M | $4.3M | $2.4M | $1.4M | $1.5M (Evento Q2) | $8.9M |
-| Jul | $11.0M | $4.2M | $2.4M | $1.4M | $2.5M (Setup Sede Stgo) | $7.4M |
-| Ago | $12.5M | $4.8M | $2.8M | $1.6M | $1.0M | $9.6M |
-| Sep | $13.2M | $5.0M | $2.8M | $1.6M | $1.2M (Evento Q3) | $12.2M |
-| Oct | $12.8M | $4.9M | $2.8M | $1.6M | $0.8M | $14.9M |
-| Nov | $13.5M | $5.1M | $2.8M | $1.6M | $1.8M (Evento Q4) | $17.1M |
-| Dic | $14.0M | $5.3M | $2.8M | $1.6M | $0.7M | **$20.7M** |
+| Jul | $11.0M | $4.2M | $2.4M | $1.4M | $2.5M (Setup San Marcos) | $7.4M |
+| Ago | $14.5M | $5.5M | $3.8M | $1.6M | $1.0M | $10.0M |
+| Sep | $15.2M | $5.8M | $3.8M | $1.6M | $1.2M (Evento Q3) | $12.6M |
+| Oct | $15.8M | $6.0M | $3.8M | $1.6M | $0.8M | $15.2M |
+| Nov | $16.5M | $6.3M | $3.8M | $1.6M | $1.8M (Evento Q4) | $18.0M |
+| Dic | $17.0M | $6.5M | $3.8M | $1.6M | $0.7M | **$22.8M** |
 
-> **Caja neta anual ~$20.7M** → Reserva 3-6 meses opex consolidado ($12-15M) + Capital expansión Año 2.
+> **Caja neta anual ~$22.8M** → Reserva 3-6 meses opex consolidado ($12-15M) + Capital expansión Año 2 (Santiago).
 
 ---
 
@@ -142,7 +154,8 @@
 | +5% ocupación clases | +$3.2M/año |
 | -5% churn | +$4.8M/año (LTV ↑) |
 | 1 Seminario extra trimestre | +$2.5M/año |
-| Nueva sede Santiago (60 alumnos) | +$9.0M/año (Royalty + Fee base) |
+| **Sede San Marcos (40 alumnos)** | **+$9.5M/año** (Royalty + Fee base + Merch) |
+| Nueva sede Santiago (50 alumnos) | +$7.0M/año (Royalty + Fee base) |
 | Merch E-commerce x2 | +$1.8M/año |
 
 ---
@@ -160,19 +173,20 @@
 
 ## SUELDOS BASE DETALLADOS 2027 (CLP Mensuales)
 
-| Socio | Sueldo Base | Cotizaciones (1.7x) | Costo Total Empresa | Variable Anual Estimada |
-|-------|-------------|---------------------|---------------------|------------------------|
-| Marco (GG) | $1.800.000 | $1.260.000 | $3.060.000 | 5-10% EBITDA |
-| Franco (Ops) | $1.350.000 | $945.000 | $2.295.000 | % Margen Eventos |
-| Benjamín (Ops) | $1.350.000 | $945.000 | $2.295.000 | % Margen Eventos |
-| Maxi (Com) | $1.150.000 | $805.000 | $1.955.000 | % Ventas Merch + Sedes |
-| **TOTAL** | **$5.650.000** | **$3.955.000** | **$9.605.000** | — |
+| Socio | Sueldo Base SpA | Cotizaciones (1.7x) | Costo Total Empresa SpA | Variable Anual SpA | Honorarios Instructor Club (Boletas) |
+|-------|-----------------|---------------------|------------------------|-------------------|--------------------------------------|
+| Marco (GG) | $1.800.000 | $1.260.000 | $3.060.000 | 5-10% EBITDA | — |
+| Franco (Ops) | $1.350.000 | $945.000 | $2.295.000 | % Margen Eventos | — |
+| **Benjamín (Ops + Instructor)** | **$1.350.000** | **$945.000** | **$2.295.000** | **% Margen Eventos + % Sede San Marcos** | **$12-18k/hr (máx 30hrs/sem)** |
+| Maxi (Com) | $1.150.000 | $805.000 | $1.955.000 | % Ventas Merch + Sedes | — |
+| **TOTAL** | **$5.650.000** | **$3.955.000** | **$9.605.000** | — | **~$1.5-2.5M/año (Benjamín)** |
 
-> **Costo anual sueldos + cotizaciones: ~$115M** (Base) / ~$130M (Agresivo con ajustes)
+> **Costo anual sueldos + cotizaciones SpA: ~$115M** (Base) / ~$130M (Agresivo).  
+> **Benjamín:** Contrato laboral SpA (9-15h) + Boletas honorarios Club (18-21h, máx 30hrs/sem). No superposición horaria.
 
 ---
 
-## INVERSIÓN INICIAL REQUERIDA (Setup SpA + Tienda)
+## INVERSIÓN INICIAL REQUERIDA (Setup SpA + Tienda + Sede San Marcos)
 
 | Concepto | Monto CLP | Financiamiento |
 |----------|-----------|----------------|
@@ -181,9 +195,10 @@
 | Tech setup (multi-tenancy, hosting, dominios) | $2.500.000 | Aportes socios |
 | Marketing marca / lanzamiento | $2.000.000 | Aportes socios |
 | **Tienda Shopify Setup** (tema, apps, Transbank, migración, fotos) | **$2.500.000** | **Capital SpA** |
-| Stock inicial consignado Club | $1.000.000 | SpA financia |
+| Stock inicial consignado Club Concepción | $1.000.000 | SpA financia |
+| **Setup Sede San Marcos** (Fit-out, tatami 100m², equipamiento, tech, branding) | **$8.000.000** | **Fee Setup $4M (Club→SpA) + Capital SpA $4M** |
 | Seguros (RC, D&O, Key-Man) | $2.000.000 | Gasto SpA |
-| **TOTAL** | **~$28.3M** | **Ver estructura abajo** |
+| **TOTAL** | **~$36.3M** | **Ver estructura abajo** |
 
 ---
 
@@ -191,12 +206,14 @@
 
 | Fuente | Monto | Comentario |
 |--------|-------|------------|
-| Préstamo Club → SpA (sin interés, 24 cuotas) | $15.000.000 | Club tiene superávit proyectado $61M Base |
-| Aportes socios (cuenta corriente) | $10.000.000 | Según %: Marco $4M, Franco $2M, Benja $2M, Maxi $2M |
+| Préstamo Club → SpA (sin interés, 24 cuotas) | $15.000.000 | Club tiene superávit proyectado $62M Base |
+| Fee Setup San Marcos (Club→SpA) | $4.000.000 | Pagado al firmar LOI |
+| Aportes socios (cuenta corriente) | $12.000.000 | Según %: Marco $4.8M, Franco $2.4M, Benja $2.4M, Maxi $2.4M |
 | Capital mínimo SpA ($1.000) | $1.000 | Formal |
-| **TOTAL** | **$25.000.001** | **Cubre setup + 3 meses opex** |
+| **TOTAL** | **$31.000.001** | **Cubre setup + 3 meses opex + San Marcos fit-out** |
 
-> **Ventaja préstamo Club:** No diluye, no tiene costo, se paga con fee base meses 4-27. Contador valida tratamiento tributario.
+> **Ventaja préstamo Club:** No diluye, no tiene costo, se paga con fee base meses 4-27. Contador valida tratamiento tributario.  
+> **Fee Setup San Marcos:** Se cobra al Club al firmar LOI, cubre 50% fit-out. Resto sale de capital SpA.
 
 ---
 
@@ -204,16 +221,19 @@
 
 | KPI | Fórmula | Meta Base | Alerta Roja | Responsable |
 |-----|---------|-----------|-------------|-------------|
-| **Ingresos Netos Club** | Cuotas + Matrículas + Subvenciones + Patrocinios - Dev - Becas | >$10.8M/mes | <$8.5M 2 meses | Marco + Contador |
-| **Fee Base SpA** | 38% Ingresos Netos Club | >$4.1M/mes | <$3.2M 2 meses | Marco + Contador |
-| **EBITDA SpA** | Ingresos SpA - Costos Fijos - Costos Variables | >$0 (Break-even Q3) | Negativo 3 meses | Marco + Contador |
+| **Ingresos Netos Club** | Cuotas + Matrículas + Subvenciones + Patrocinios - Dev - Becas | >$12.5M/mes | <$10M 2 meses | Marco + Contador |
+| **Fee Base SpA** | 38% Ingresos Netos Club | >$4.8M/mes | <$3.8M 2 meses | Marco + Contador |
+| **EBITDA SpA** | Ingresos SpA - Costos Fijos - Costos Variables | >$0 (Break-even Q2) | Negativo 3 meses | Marco + Contador |
 | **Cobranza Efectiva** | Cuotas pagadas / Cuotas emitidas | ≥ 90% | <85% | Marco + Contador |
 | **Morosidad >60d** | Saldo vencido >60d / Cartera total | ≤ 5% | >8% | Marco + Contador |
 | **CAC (Costo Adquisición)** | Marketing Spend / Nuevos Matriculados | <$25.000 | >$35.000 | Maxi |
 | **LTV** | (Mensualidad × 12 × % Retención) / Churn | >$500.000 | <$350.000 | Maxi |
-| **Margen Merch Blended** | (Ingresos Web + Club - COGS) / Ingresos | >50% | <40% | Maxi |
-| **Margen Eventos** | (Ingresos - Costos Directos) / Ingresos | >25% | <15% | Franco/Benja |
+| **Margen Merch Blended** | (Ing Web + Club - COGS) / Ingresos | >50% | <40% | Maxi |
+| **Margen Eventos** | (Ing - Costos Directos) / Ing | >25% | <15% | Franco/Benja |
 | **Caja Consolidada** | Saldo bancario Club + SpA | >3 meses opex | <1.5 meses opex | Marco |
+| **Sede San Marcos - Alumnos** | Alumnos activos pagando | >40 Mes 6 | <25 Mes 6 | Benjamín |
+| **Sede San Marcos - Ingresos Netos** | Cuotas + Matrículas + Merch - Costos sede | >$8M/mes Mes 6 | <$5M Mes 6 | Benjamín + Marco |
+| **Sede San Marcos - NPS** | Encuesta satisfacción alumnos | >50 | <40 | Benjamín |
 
 ---
 **ELABORADO POR:** Gerencia General SpA (Marco Andrés Rivas Molina)  

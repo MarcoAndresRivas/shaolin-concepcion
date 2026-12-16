@@ -30,6 +30,17 @@
     │ • Envíos        │ │ • Registro   │ │ • Descuento vol. │
     │ • Devoluciones  │ │   semanal    │ │ • Envío directo  │
     └─────────────────┘ └──────────────┘ └──────────────────┘
+                              │
+                              ▼
+                    ┌─────────────────────────┐
+                    │   MULTI-LOCATION STOCK  │
+                    │  (Shopify Locations)    │
+                    ├─────────────────────────┤
+                    │ • Club Concepción       │
+                    │ • Sede San Marcos       │
+                    │ • Bodega Central SpA    │
+                    │ • Futuras Sedes         │
+                    └─────────────────────────┘
 ```
 
 ---
@@ -56,9 +67,10 @@
 | Día | Tarea | Responsable | Detalle | Estado |
 |-----|-------|-------------|---------|--------|
 | **Lunes** | Configurar Dominio `tienda.shaolinchile.cl` | Dev | DNS: CNAME `tienda` → `shops.myshopify.com` → SSL automático | ☐ |
-| **Martes** | Apps Clave | Marco | **Klaviyo** (email), **Judge.me** (reviews), **Stock Sync** (multi-sede futuro), **B2B/Wholesale** (colegios) | ☐ |
-| **Miércoles** | **Stock Consignado Club** | Maxi + Franco/Benja | Location "Club Concepción" → Asignar 20-30 und top-sellers (poleras, pantalones, guantes) | ☐ |
-| **Miércoles** | Hoja Conciliación Semanal | Maxi | Google Sheet compartido: SKU, Cantidad, Precio, Total, Fecha, Responsable recepción | ☐ |
+| **Martes** | Apps Clave | Marco | **Klaviyo** (email), **Judge.me** (reviews), **Stock Sync** (multi-sede), **B2B/Wholesale** (colegios) | ☐ |
+| **Miércoles** | **Stock Consignado Club Concepción** | Maxi + Franco/Benja | Location "Club Concepción" → Asignar 20-30 und top-sellers (poleras, pantalones, guantes) | ☐ |
+| **Miércoles** | **Configurar Location "Sede San Marcos" (Preparación)** | Maxi + Benjamín | Settings → Locations → Add "Sede San Marcos" → Stock 0 (se llena en Mes 2-3) | ☐ |
+| **Miércoles** | Hoja Conciliación Semanal | Maxi | Google Sheet compartido: SKU, Cantidad, Precio, Total, Fecha, Responsable recepción, **Location** | ☐ |
 | **Jueves** | **Desactivar Carrito Web Club** | Dev | Quitar botones "Comprar" → Banner "Tienda oficial: tienda.shaolinchile.cl" + Redirección 301 | ☐ |
 | **Viernes** | **Comunicación Lanzamiento** | Maxi | Email + WhatsApp + Story IG + Anuncio clase: "Nueva tienda, mismos precios, mejor envío" | ☐ |
 | **Sábado** | **Primera Factura Fee Merch 15%** | Maxi + Contador | Ventas Location "Club Concepción" → Reporte → Fee 15% → Factura Exenta Club | ☐ |
@@ -82,8 +94,9 @@ botella-termica,Botella Térmica Shaolin 750ml,"<p>Botella acero inoxidable, dob
 
 ---
 
-## 4. SKUs CONSIGNADOS CLUB (INICIAL — 20-30 Unidades)
+## 4. SKUs CONSIGNADOS CLUB (INICIAL — 20-30 Unidades por Sede)
 
+### Club Concepción (Semana 2)
 | SKU | Producto | Tallas/Variantes | Cantidad Inicial | Precio Venta | COGS Estimado | Margen |
 |-----|----------|------------------|------------------|--------------|---------------|--------|
 | POL-NEG-S/M/L/XL | Polera Negra | S, M, L, XL | 5 c/u (20 total) | $24.990 | $10.000 | 60% |
@@ -92,9 +105,20 @@ botella-termica,Botella Térmica Shaolin 750ml,"<p>Botella acero inoxidable, dob
 | GUANT-ENT-UNI | Guantes Entrenamiento | Única | 10 pares | $18.990 | $7.500 | 60% |
 | VEND-NEG/ROJ/BLA-450 | Vendas 4.5m | Negro, Rojo, Blanco | 10 c/u (30 total) | $5.990 | $2.000 | 66% |
 | BOT-TER-NEG | Botella Térmica 750ml | Negro | 8 und | $14.990 | $5.500 | 63% |
-| **TOTAL INICIAL** | | | **~92 unidades** | | **Inversión COGS ~$650k** | |
+| **TOTAL CONCEPCIÓN** | | | **~92 unidades** | | **Inversión COGS ~$650k** | |
 
-> **Reposición:** Jueves semanal. Maxi revisa ventas → Franco/Benja reponen desde bodega SpA.
+### Sede San Marcos (Mes 2-3 — Post Apertura)
+| SKU | Producto | Tallas/Variantes | Cantidad Inicial | Precio Venta | COGS Estimado | Margen |
+|-----|----------|------------------|------------------|--------------|---------------|--------|
+| POL-NEG-S/M/L/XL | Polera Negra | S, M, L, XL | 3 c/u (12 total) | $24.990 | $10.000 | 60% |
+| POL-BLA-S/M/L/XL | Polera Blanca | S, M, L, XL | 2 c/u (8 total) | $24.990 | $10.000 | 60% |
+| PANT-NEG-S/M/L | Pantalón Negro | S, M, L | 3 c/u (9 total) | $32.990 | $13.000 | 60% |
+| GUANT-ENT-UNI | Guantes Entrenamiento | Única | 6 pares | $18.990 | $7.500 | 60% |
+| VEND-NEG/ROJ/BLA-450 | Vendas 4.5m | Negro, Rojo, Blanco | 6 c/u (18 total) | $5.990 | $2.000 | 66% |
+| BOT-TER-NEG | Botella Térmica 750ml | Negro | 5 und | $14.990 | $5.500 | 63% |
+| **TOTAL SAN MARCOS** | | | **~58 unidades** | | **Inversión COGS ~$400k** | |
+
+> **Reposición:** Jueves semanal. Maxi revisa ventas por Location → Franco/Benja reponen desde bodega SpA. Transferencias entre Locations via Shopify Admin.
 
 ---
 
@@ -111,22 +135,23 @@ botella-termica,Botella Térmica Shaolin 750ml,"<p>Botella acero inoxidable, dob
 
 ---
 
-## 6. CONCILIACIÓN SEMANAL CANAL CLUB (Proceso)
+## 6. CONCILIACIÓN SEMANAL CANAL CLUB (Proceso Multi-Location)
 
-**Cuándo:** Viernes 12:00 — **Quién:** Maxi + Recepción Club  
-**Herramienta:** Google Sheet `Conciliación_Merch_Club_YYYY_WW.xlsx`
+**Cuándo:** Viernes 12:00 — **Quién:** Maxi + Recepción Club (cada sede)  
+**Herramienta:** Google Sheet `Conciliación_Merch_Club_YYYY_WW.xlsx` (pestañas por Location)
 
 | Paso | Acción | Responsable |
 |------|--------|-------------|
-| 1 | Recepción Club envía: SKU, Cantidad Vendida, Precio Unitario, Total, Fecha, Vendedor | Recepción |
-| 2 | Maxi verifica vs Location "Club Concepción" en Shopify (stock actual vs anterior) | Maxi |
-| 3 | Si diferencia >0: Anotar como "Pérdida/Regalo/Error" → Club paga COGS si pérdida | Maxi |
-| 4 | Maxi calcula: **Ventas Netas = Total Bruto - Devoluciones** | Maxi |
-| 5 | **Fee Club 15% = Ventas Netas × 0.15** | Maxi |
-| 6 | Maxi genera reporte PDF + envía a Contador SpA + Club | Maxi |
-| 7 | Contador SpA emite **Factura Exenta** a Club: "Fee Merch Canal Club 15% - Semana WW" | Contador |
+| 1 | Recepción cada sede envía: SKU, Cantidad Vendida, Precio Unitario, Total, Fecha, Vendedor, **Location** | Recepción (Concepción / San Marcos) |
+| 2 | Maxi verifica vs Location correspondiente en Shopify (stock actual vs anterior) | Maxi |
+| 3 | Si diferencia >0: Anotar como "Pérdida/Regalo/Error" → Sede paga COGS si pérdida | Maxi |
+| 4 | Maxi calcula por Location: **Ventas Netas = Total Bruto - Devoluciones** | Maxi |
+| 5 | **Fee Club 15% = Ventas Netas × 0.15** (por Location) | Maxi |
+| 6 | Maxi genera reporte PDF consolidado + por Location → envía a Contador SpA + Club | Maxi |
+| 7 | Contador SpA emite **Factura Exenta** a Club: "Fee Merch Canal Club 15% - Semana WW" (detalle por sede) | Contador |
 | 8 | Club paga en 10 días corridos (transferencia Cuenta SpA) | Club |
-| 9 | Franco/Benja reponen stock según ventas (jueves siguiente) | Franco/Benja |
+| 9 | Franco/Benja reponen stock según ventas por Location (jueves siguiente) | Franco/Benja |
+| 10 | **Transferencias entre Locations** (Bodega Central → Sedes) via Shopify Admin → Inventory → Transfers | Franco/Benja |
 
 ---
 
@@ -233,14 +258,16 @@ botella-termica,Botella Térmica Shaolin 750ml,"<p>Botella acero inoxidable, dob
 
 ---
 
-## 12. ESCALABILIDAD FUTURA (Franquicias)
+## 12. ESCALABILIDAD FUTURA (Franquicias + Sedes Propias)
 
 | Fase | Acción | Responsable |
 |------|--------|-------------|
-| **Fase 1 (Actual)** | Single store `tienda.shaolinchile.cl` + Location "Club Concepción" | Maxi |
-| **Fase 2 (Sede 2)** | Agregar Location "Sede Santiago" → Stock compartido / Transferencias entre locations | Maxi + Franco/Benja |
+| **Fase 1 (Actual)** | Single store `tienda.shaolinchile.cl` + Locations: "Club Concepción", "Sede San Marcos", "Bodega Central SpA" | Maxi |
+| **Fase 2 (Sede 3+)** | Agregar Locations por nueva sede → Stock compartido / Transferencias entre locations / Reglas reposición automáticas | Maxi + Franco/Benja |
 | **Fase 3 (Franquicias)** | Shopify **Markets** o **Multi-store** (subdominios `santiago.tienda.shaolinchile.cl`) → Cada franquiciado gestiona su stock/pedidos, SpA ve consolidado | Marco + Dev |
 | **Fase 4 (B2B Masivo)** | **Shopify Plus** + **B2B Wholesale Channel** → Portal mayoristas colegios/empresas con precios net 30, catálogo exclusivo | Maxi + Dev |
+
+> **Regla:** Cada sede propia = 1 Location en Shopify. Franquiciados = sub-cuenta o store separado con sync automático a SpA master.
 
 ---
 
